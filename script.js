@@ -26,6 +26,20 @@ referenceThumbs.forEach((thumb, index) => {
   });
 });
 
+
+// Campaign attribution is stored locally and copied into the project form.
+const campaignKeys = ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content"];
+const campaignData = {};
+const query = new URLSearchParams(window.location.search);
+campaignKeys.forEach(key => { const value = query.get(key); if (value) { campaignData[key] = value; localStorage.setItem(`hanif-${key}`, value); } else campaignData[key] = localStorage.getItem(`hanif-${key}`) || ""; });
+campaignData.landing_page = window.location.href; campaignData.referrer = document.referrer || "";
+$$('#project-form input[type="hidden"]').forEach(input => { if (input.name in campaignData) input.value = campaignData[input.name]; });
+
+// These hooks are intentionally passive until a real GA4/Google Ads ID and form endpoint are configured.
+window.dataLayer = window.dataLayer || [];
+function trackMarketingEvent(name, params = {}) { window.dataLayer.push({ event: name, ...params }); if (typeof window.gtag === "function") window.gtag("event", name, params); }
+$$('[data-track]').forEach(element => element.addEventListener("click", () => trackMarketingEvent(element.dataset.track, {page_location: window.location.href, ...campaignData})));
+
 const serviceData = [
   {kicker:"EXCAVATION",title:"گودبرداری",alt:"بیل مکانیکی در کارگاه عمرانی",desc:"برنامه‌ریزی و اجرای گودبرداری با توجه به شرایط زمین، دسترسی کارگاه، عمق عملیات و الزامات ایمنی پروژه.",image:"assets/images/service-earthworks.jpg"},
   {kicker:"SOIL STABILIZATION",title:"تحکیم خاک",alt:"عملیات عمرانی و آماده‌سازی کارگاه",desc:"بررسی شرایط خاک و انتخاب روش مناسب برای پایدارسازی و تحکیم، با تأمین و تجهیز متناسب با نیاز واقعی پروژه.",image:"assets/images/capabilities-cutting.jpg"},
@@ -65,6 +79,6 @@ themeToggle?.addEventListener("click", updateTheme);
 
 const WHATSAPP_NUMBER = "";
 const form = $("#project-form");
-form?.addEventListener("submit", event => { event.preventDefault(); const status = $(".form-status", form); if (!/^\d{10,15}$/.test(WHATSAPP_NUMBER)) { status.textContent = "این فرم نمایشی است؛ پس از تأیید و ثبت شماره واتساپ شرکت، ارسال درخواست فعال می‌شود."; return; } status.textContent = "در حال آماده‌سازی درخواست..."; });
+form?.addEventListener("submit", event => { event.preventDefault(); const status = $(".form-status", form); if (!/^\d{10,15}$/.test(WHATSAPP_NUMBER)) { trackMarketingEvent("lead_form_demo_attempt", {service: form.service?.value || "", city: form.city?.value || ""}); status.textContent = "این فرم نمایشی است؛ پس از تأیید و ثبت شماره واتساپ شرکت، ارسال درخواست فعال می‌شود."; return; } trackMarketingEvent("generate_lead", {service: form.service?.value || "", city: form.city?.value || ""}); status.textContent = "در حال آماده‌سازی درخواست..."; });
 
 const preloader = $(".preloader"); const hidePreloader = () => preloader?.classList.add("done"); window.addEventListener("load", () => setTimeout(hidePreloader, 350)); setTimeout(hidePreloader, 4000);
