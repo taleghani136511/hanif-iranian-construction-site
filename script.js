@@ -40,6 +40,24 @@ window.dataLayer = window.dataLayer || [];
 function trackMarketingEvent(name, params = {}) { window.dataLayer.push({ event: name, ...params }); if (typeof window.gtag === "function") window.gtag("event", name, params); }
 $$('[data-track]').forEach(element => element.addEventListener("click", () => trackMarketingEvent(element.dataset.track, {page_location: window.location.href, ...campaignData})));
 
+// Optional local Anime.js enhancement. The page remains fully usable without motion.
+const motionApi = window.anime || window.animejs;
+const reducedMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+if (motionApi && !reducedMotion) {
+  document.body.classList.add("motion-ready");
+  const revealItems = $$('main > section:not(.hero)');
+  revealItems.forEach(item => item.classList.add("motion-reveal"));
+  const reveal = item => {
+    item.classList.add("motion-visible");
+    motionApi.animate(item, {opacity: 1, translateY: 0, duration: 760, ease: "out(3)"});
+    const cards = $(".project-card, .partner-placeholder, .faq-list details", item);
+    if (cards) motionApi.animate($$(".project-card, .partner-placeholder, .faq-list details", item), {opacity: 1, translateY: 0, duration: 620, delay: motionApi.stagger(70), ease: "out(3)"});
+  };
+  const observer = new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) { reveal(entry.target); observer.unobserve(entry.target); } }), {threshold: 0.12});
+  revealItems.forEach(item => observer.observe(item));
+  motionApi.animate($$(".hero-copy, .hero-reference, .hero-bottom"), {opacity: 1, translateY: 0, duration: 820, delay: motionApi.stagger(110), ease: "out(3)"});
+}
+
 const serviceData = [
   {kicker:"EXCAVATION",title:"گودبرداری",alt:"بیل مکانیکی در کارگاه عمرانی",desc:"برنامه‌ریزی و اجرای گودبرداری با توجه به شرایط زمین، دسترسی کارگاه، عمق عملیات و الزامات ایمنی پروژه.",image:"assets/images/service-earthworks.jpg"},
   {kicker:"SOIL STABILIZATION",title:"تحکیم خاک",alt:"عملیات عمرانی و آماده‌سازی کارگاه",desc:"بررسی شرایط خاک و انتخاب روش مناسب برای پایدارسازی و تحکیم، با تأمین و تجهیز متناسب با نیاز واقعی پروژه.",image:"assets/images/capabilities-cutting.jpg"},
