@@ -1,0 +1,70 @@
+const $ = (selector, root = document) => root.querySelector(selector);
+const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+const toFa = (number) => String(number).padStart(2, "0").replace(/\d/g, d => "۰۱۲۳۴۵۶۷۸۹"[d]);
+
+const referenceThumbs = $$(".reference-thumb");
+const heroReferenceImage = $("#hero-reference-image");
+const heroReferenceTitle = $("#hero-reference-title");
+const heroReferenceKicker = $("#hero-reference-kicker");
+referenceThumbs.forEach((thumb, index) => {
+  const activate = () => {
+    referenceThumbs.forEach((item, i) => {
+      const active = i === index;
+      item.classList.toggle("active", active);
+      item.setAttribute("aria-selected", String(active));
+    });
+    if (heroReferenceImage) { heroReferenceImage.src = thumb.dataset.image; heroReferenceImage.alt = `تصویر نمایشی ${thumb.dataset.title}`; }
+    if (heroReferenceTitle) heroReferenceTitle.textContent = thumb.dataset.title;
+    if (heroReferenceKicker) heroReferenceKicker.textContent = thumb.dataset.kicker;
+  };
+  thumb.addEventListener("click", activate);
+  thumb.addEventListener("keydown", event => {
+    let next = null;
+    if (event.key === "ArrowRight" || event.key === "ArrowDown") next = (index + 1) % referenceThumbs.length;
+    if (event.key === "ArrowLeft" || event.key === "ArrowUp") next = (index - 1 + referenceThumbs.length) % referenceThumbs.length;
+    if (next !== null) { event.preventDefault(); referenceThumbs[next].focus(); referenceThumbs[next].click(); }
+  });
+});
+
+const serviceData = [
+  {kicker:"EXCAVATION",title:"گودبرداری",alt:"بیل مکانیکی در کارگاه عمرانی",desc:"برنامه‌ریزی و اجرای گودبرداری با توجه به شرایط زمین، دسترسی کارگاه، عمق عملیات و الزامات ایمنی پروژه.",image:"assets/images/service-earthworks.jpg"},
+  {kicker:"SOIL STABILIZATION",title:"تحکیم خاک",alt:"عملیات عمرانی و آماده‌سازی کارگاه",desc:"بررسی شرایط خاک و انتخاب روش مناسب برای پایدارسازی و تحکیم، با تأمین و تجهیز متناسب با نیاز واقعی پروژه.",image:"assets/images/capabilities-cutting.jpg"},
+  {kicker:"STRUCTURAL STRENGTHENING",title:"مقاوم‌سازی اسکلت",alt:"آرماتوربندی سازه برای مقاوم‌سازی",desc:"اجرای عملیات مقاوم‌سازی در سازه‌های فلزی و بتنی بر اساس نقشه‌ها، جزئیات اجرایی و شرایط موجود سازه.",image:"assets/images/rebar.jpg"},
+  {kicker:"STEEL & CONCRETE FRAME",title:"اجرای اسکلت فلزی و بتنی",alt:"آرماتوربندی و اجرای سازه",desc:"هماهنگی و اجرای اسکلت فلزی و بتنی با تمرکز بر توالی عملیات، دقت اجرا و الزامات ایمنی کارگاه.",image:"assets/images/hero-construction.jpg"},
+  {kicker:"CONCRETE CUTTING",title:"برش بتن و عملیات تخصصی",alt:"اپراتور در حال برش بتن با دستگاه",desc:"برش دقیق بتن و ایجاد بازشو در اجزای سازه‌ای با انتخاب روش، تیغه و تجهیزات متناسب با عمق و شرایط اجرایی.",image:"assets/images/service-wall-saw.jpg"}
+];
+const serviceTabs = $$(".service-tab");
+function selectService(index, focus = false) {
+  const data = serviceData[index]; if (!data) return;
+  serviceTabs.forEach((tab, i) => { const active = i === index; tab.classList.toggle("active", active); tab.setAttribute("aria-selected", String(active)); tab.tabIndex = active ? 0 : -1; if (active && focus) tab.focus(); });
+  $("#service-kicker").textContent = data.kicker; $("#service-title").textContent = data.title; $("#service-description").textContent = data.desc;
+  const image = $("#service-image"); image.src = data.image; image.alt = data.alt;
+  $("#service-panel")?.setAttribute("aria-labelledby", `service-tab-${index}`);
+  const counter = $("#service-index"); if (counter) counter.textContent = `${toFa(index + 1)} / ${toFa(serviceData.length)}`;
+}
+serviceTabs.forEach((tab, index) => { tab.addEventListener("click", () => selectService(index)); tab.addEventListener("keydown", event => { let next = null; if (["ArrowDown","ArrowRight"].includes(event.key)) next = (index + 1) % serviceTabs.length; if (["ArrowUp","ArrowLeft"].includes(event.key)) next = (index - 1 + serviceTabs.length) % serviceTabs.length; if (event.key === "Home") next = 0; if (event.key === "End") next = serviceTabs.length - 1; if (next !== null) { event.preventDefault(); selectService(next, true); } }); });
+
+const filterButtons = $$(".filter-btn"); const projectCards = $$(".project-card"); const projectCount = $("#project-count");
+filterButtons.forEach(button => button.addEventListener("click", () => { const filter = button.dataset.filter; let visible = 0; filterButtons.forEach(item => { const active = item === button; item.classList.toggle("active", active); item.setAttribute("aria-pressed", String(active)); }); projectCards.forEach(card => { const show = filter === "all" || card.dataset.category === filter; card.classList.toggle("hidden", !show); if (show) visible += 1; }); if (projectCount) projectCount.textContent = `${toFa(visible)} / ITEMS`; }));
+
+const lightbox = $(".lightbox"); const lightboxImage = lightbox?.querySelector("img"); const lightboxCaption = $("#lightbox-caption"); const lightboxClose = $(".lightbox-close"); let lastFocused = null;
+function openLightbox(button) { if (!lightbox) return; lastFocused = document.activeElement; lightboxImage.src = button.dataset.image; lightboxImage.alt = button.dataset.title; lightboxCaption.textContent = button.dataset.title; lightbox.classList.add("open"); lightbox.setAttribute("aria-hidden", "false"); document.body.style.overflow = "hidden"; setTimeout(() => { if (lightbox.classList.contains("open")) lightboxClose.focus({preventScroll:true}); }, 300); }
+function closeLightbox() { if (!lightbox?.classList.contains("open")) return; lightbox.classList.remove("open"); lightbox.setAttribute("aria-hidden", "true"); document.body.style.overflow = ""; lastFocused?.focus(); }
+$$(".project-open").forEach(button => button.addEventListener("click", () => openLightbox(button))); lightboxClose?.addEventListener("click", closeLightbox); lightbox?.addEventListener("click", event => { if (event.target === lightbox) closeLightbox(); });
+document.addEventListener("keydown", event => { if (!lightbox?.classList.contains("open")) return; if (event.key === "Escape") closeLightbox(); if (event.key === "Tab") { event.preventDefault(); lightboxClose.focus(); } });
+
+const menu = $(".main-nav"); const toggle = $(".menu-toggle");
+function setMenu(open) { if (!menu || !toggle) return; menu.classList.toggle("open", open); toggle.setAttribute("aria-expanded", String(open)); toggle.setAttribute("aria-label", open ? "بستن منو" : "باز کردن منو"); }
+toggle?.addEventListener("click", () => setMenu(!menu.classList.contains("open"))); $$(".main-nav a").forEach(link => link.addEventListener("click", () => setMenu(false)));
+
+const themeToggle = $(".theme-toggle");
+const savedTheme = localStorage.getItem("nuvex-theme");
+if (savedTheme === "light") document.body.classList.add("light-mode");
+function updateTheme() { const light = document.body.classList.toggle("light-mode"); localStorage.setItem("nuvex-theme", light ? "light" : "dark"); themeToggle?.setAttribute("aria-pressed", String(light)); }
+themeToggle?.addEventListener("click", updateTheme);
+
+const WHATSAPP_NUMBER = "";
+const form = $("#project-form");
+form?.addEventListener("submit", event => { event.preventDefault(); const status = $(".form-status", form); if (!/^\d{10,15}$/.test(WHATSAPP_NUMBER)) { status.textContent = "این فرم نمایشی است؛ پس از تأیید و ثبت شماره واتساپ شرکت، ارسال درخواست فعال می‌شود."; return; } status.textContent = "در حال آماده‌سازی درخواست..."; });
+
+const preloader = $(".preloader"); const hidePreloader = () => preloader?.classList.add("done"); window.addEventListener("load", () => setTimeout(hidePreloader, 350)); setTimeout(hidePreloader, 4000);
