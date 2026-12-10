@@ -2,6 +2,23 @@ const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 const toFa = (number) => String(number).padStart(2, "0").replace(/\d/g, d => "۰۱۲۳۴۵۶۷۸۹"[d]);
 
+// Bilingual first-screen welcome gate. It is intentionally functional without
+// an external framework and falls back to the static site through <noscript>.
+const welcomeGate = $("#welcome-gate");
+const welcomeEnter = $("#welcome-enter");
+if (welcomeGate) {
+  document.body.classList.add("welcome-gate-active");
+  requestAnimationFrame(() => welcomeGate.classList.add("welcome-gate-ready"));
+  const enterSite = () => {
+    welcomeGate.classList.add("is-leaving");
+    document.body.classList.remove("welcome-gate-active");
+    const welcomeReducedMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    window.setTimeout(() => welcomeGate.remove(), welcomeReducedMotion ? 0 : 680);
+  };
+  welcomeEnter?.addEventListener("click", enterSite);
+  welcomeEnter?.addEventListener("keydown", event => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); enterSite(); } });
+}
+
 const referenceThumbs = $$(".reference-thumb");
 const heroReferenceImage = $("#hero-reference-image");
 const heroReferenceTitle = $("#hero-reference-title");
