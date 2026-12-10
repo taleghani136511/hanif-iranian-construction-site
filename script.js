@@ -128,6 +128,9 @@ document.addEventListener("keydown", event => { if (!lightbox?.classList.contain
 const menu = $(".main-nav"); const toggle = $(".menu-toggle");
 function setMenu(open) { if (!menu || !toggle) return; menu.classList.toggle("open", open); toggle.setAttribute("aria-expanded", String(open)); toggle.setAttribute("aria-label", open ? "بستن منو" : "باز کردن منو"); }
 toggle?.addEventListener("click", () => setMenu(!menu.classList.contains("open"))); $$(".main-nav a").forEach(link => link.addEventListener("click", () => setMenu(false)));
+const hero6Menu = $(".hero6-menu"); const hero6Links = $(".hero6-links");
+hero6Menu?.addEventListener("click", () => { const open = hero6Links?.classList.toggle("open"); hero6Menu.setAttribute("aria-expanded", String(Boolean(open))); });
+$$('.hero6-links a').forEach(link => link.addEventListener('click', () => hero6Links?.classList.remove('open')));
 
 const themeToggle = $(".theme-toggle");
 const savedTheme = localStorage.getItem("nuvex-theme");
