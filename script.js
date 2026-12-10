@@ -89,14 +89,14 @@ async function selectService(index, focus = false) {
   const data = serviceData[index]; if (!data || serviceChangeInProgress) return;
   serviceChangeInProgress = true;
   serviceTabs.forEach((tab, i) => { const active = i === index; tab.classList.toggle("active", active); tab.setAttribute("aria-selected", String(active)); tab.tabIndex = active ? 0 : -1; if (active && focus) tab.focus(); });
-  animateMotion([serviceCopy, $("#service-image")], {opacity:[1,0], translateY:[0,-12], duration:210, ease:"in(2)"});
-  await waitMotion(220);
+  animateMotion([serviceCopy, $("#service-image")], {opacity:[1,0], translateY:[0,-24], duration:320, ease:"in(2)"});
+  await waitMotion(330);
   $("#service-kicker").textContent = data.kicker; $("#service-title").textContent = data.title; $("#service-description").textContent = data.desc;
   const image = $("#service-image"); image.src = data.image; image.alt = data.alt;
   $("#service-panel")?.setAttribute("aria-labelledby", `service-tab-${index}`);
   const counter = $("#service-index"); if (counter) counter.textContent = `${toFa(index + 1)} / ${toFa(serviceData.length)}`;
   animateMotion([serviceCopy, image], {opacity:[0,1], translateY:[12,0], duration:520, ease:"out(3)"});
-  await waitMotion(540);
+  await waitMotion(720);
   serviceChangeInProgress = false;
 }
 serviceTabs.forEach((tab, index) => { tab.addEventListener("click", () => selectService(index)); tab.addEventListener("keydown", event => { let next = null; if (["ArrowDown","ArrowRight"].includes(event.key)) next = (index + 1) % serviceTabs.length; if (["ArrowUp","ArrowLeft"].includes(event.key)) next = (index - 1 + serviceTabs.length) % serviceTabs.length; if (event.key === "Home") next = 0; if (event.key === "End") next = serviceTabs.length - 1; if (next !== null) { event.preventDefault(); selectService(next, true); } }); });
@@ -109,17 +109,17 @@ async function animateProjectFilter(filter, activeButton) {
   filterButtons.forEach(item => { const active = item === activeButton; item.classList.toggle("active", active); item.setAttribute("aria-pressed", String(active)); });
   const visibleCards = projectCards.filter(card => filter === "all" || card.dataset.category === filter);
   const currentCards = projectCards.filter(card => !card.classList.contains("hidden"));
-  if (currentCards.length) { animateMotion(currentCards, {opacity:[1,0], translateY:[0,12], duration:180, ease:"in(2)"}); await waitMotion(190); }
-  projectCards.forEach(card => { const show = visibleCards.includes(card); card.classList.toggle("hidden", !show); if (show) { card.style.opacity = "0"; card.style.transform = "translateY(18px)"; } });
+  if (currentCards.length) { animateMotion(currentCards, {opacity:[1,0], translateY:[0,28], duration:300, ease:"in(2)"}); await waitMotion(320); }
+  projectCards.forEach(card => { const show = visibleCards.includes(card); card.classList.toggle("hidden", !show); if (show) { card.style.opacity = "0"; card.style.transform = "translateY(34px)"; } });
   if (projectCount) projectCount.textContent = `${toFa(visibleCards.length)} / ITEMS`;
-  animateMotion(visibleCards, {opacity:[0,1], translateY:[18,0], delay:motionApi && !reducedMotion ? motionApi.stagger(85) : 0, duration:520, ease:"out(3)"});
-  await waitMotion(650);
+  animateMotion(visibleCards, {opacity:[0,1], translateY:[34,0], delay:motionApi && !reducedMotion ? motionApi.stagger(140) : 0, duration:720, ease:"out(3)"});
+  await waitMotion(950);
   filterInProgress = false;
 }
 filterButtons.forEach(button => button.addEventListener("click", () => animateProjectFilter(button.dataset.filter, button)));
 
 const lightbox = $(".lightbox"); const lightboxImage = lightbox?.querySelector("img"); const lightboxCaption = $("#lightbox-caption"); const lightboxClose = $(".lightbox-close"); let lastFocused = null;
-function openLightbox(button) { if (!lightbox) return; lastFocused = button; lightboxImage.src = button.dataset.image; lightboxImage.alt = button.dataset.title; lightboxCaption.textContent = button.dataset.title; lightbox.classList.add("open"); lightbox.setAttribute("aria-hidden", "false"); document.body.style.overflow = "hidden"; lightboxClose.focus({preventScroll:true}); animateMotion(lightbox, {opacity:[0,1], duration:260, ease:"out(2)"}); animateMotion(lightboxImage, {opacity:[0,1], scale:[.94,1], duration:520, ease:"out(3)"}); animateMotion(lightboxCaption, {opacity:[0,1], translateY:[10,0], duration:360, delay:170, ease:"out(3)"}); }
+function openLightbox(button) { if (!lightbox) return; lastFocused = button; lightboxImage.src = button.dataset.image; lightboxImage.alt = button.dataset.title; lightboxCaption.textContent = button.dataset.title; lightbox.classList.add("open"); lightbox.setAttribute("aria-hidden", "false"); document.body.style.overflow = "hidden"; lightboxClose.focus({preventScroll:true}); animateMotion(lightbox, {opacity:[0,1], duration:420, ease:"out(2)"}); animateMotion(lightboxImage, {opacity:[0,1], scale:[.84,1], duration:760, ease:"out(3)"}); animateMotion(lightboxCaption, {opacity:[0,1], translateY:[22,0], duration:520, delay:220, ease:"out(3)"}); }
 function closeLightbox() { if (!lightbox?.classList.contains("open")) return; const finish = () => { lightbox.classList.remove("open"); lightbox.setAttribute("aria-hidden", "true"); document.body.style.overflow = ""; lastFocused?.focus({preventScroll:true}); }; if (!motionApi || reducedMotion) { finish(); return; } motionApi.animate(lightbox, {opacity:[1,0], duration:180, ease:"in(2)"}).then(finish); }
 $$(".project-open").forEach(button => button.addEventListener("click", () => openLightbox(button))); lightboxClose?.addEventListener("click", closeLightbox); lightbox?.addEventListener("click", event => { if (event.target === lightbox) closeLightbox(); });
 document.addEventListener("keydown", event => { if (!lightbox?.classList.contains("open")) return; if (event.key === "Escape") closeLightbox(); if (event.key === "Tab") { event.preventDefault(); lightboxClose.focus(); } });
