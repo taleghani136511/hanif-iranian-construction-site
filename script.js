@@ -55,7 +55,8 @@ if (motionApi && !reducedMotion) {
   };
   const observer = new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) { reveal(entry.target); observer.unobserve(entry.target); } }), {threshold: 0.12});
   revealItems.forEach(item => observer.observe(item));
-  motionApi.animate($$(".hero-copy, .hero-reference, .hero-bottom"), {opacity: 1, translateY: 0, duration: 820, delay: motionApi.stagger(110), ease: "out(3)"});
+  const revealHero = () => motionApi.animate($$(".hero-copy, .hero-reference, .hero-bottom"), {opacity: 1, translateY: 0, duration: 1100, delay: motionApi.stagger(180), ease: "out(3)"});
+  setTimeout(revealHero, 420);
 }
 
 const serviceData = [
