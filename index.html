@@ -20,6 +20,7 @@
   <link rel="stylesheet" href="partners.css">
   <link rel="stylesheet" href="motion.css?v=welcome-1">
   <link rel="stylesheet" href="poem-animation.css?v=1">
+  <link rel="stylesheet" href="welcome-poem.css?v=1">
   <noscript><style>.preloader,.welcome-gate{display:none}</style></noscript>
 </head>
 <body>
@@ -27,24 +28,37 @@
   <div class="preloader" aria-hidden="true"><span class="preloader-mark">ح<span>+</span></span><span class="preloader-line"></span></div>
 
   <section class="welcome-gate" id="welcome-gate" aria-labelledby="welcome-title">
-    <div class="welcome-gate-backdrop"></div>
-    <div class="welcome-gate-noise" aria-hidden="true"></div>
-    <div class="welcome-gate-orbit welcome-gate-orbit-a" data-welcome-depth="0.18" aria-hidden="true"></div>
-    <div class="welcome-gate-orbit welcome-gate-orbit-b" data-welcome-depth="0.32" aria-hidden="true"></div>
-    <div class="welcome-gate-particles" data-welcome-depth="0.5" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-    <div class="welcome-gate-inner">
-      <div class="welcome-gate-brand"><span class="brand-symbol">ح<span>+</span></span><span><b>حنیف ایرانیان</b><small>ENGINEERING &amp; CONSTRUCTION</small></span></div>
-      <div class="welcome-gate-layout">
-        <div class="welcome-gate-copy">
-          <span class="welcome-kicker">WELCOME / خوش آمدید <b>۰۱</b></span>
-          <h1 id="welcome-title">به حنیف ایرانیان<br><em>خوش آمدید.</em></h1>
-          <p lang="en" class="welcome-en">Welcome to Hanif Iranian Engineering &amp; Construction.</p>
-          <p class="welcome-poem">اینجا، هر پروژه با <span>دقت</span> آغاز می‌شود؛ از شناخت زمین و طراحی مسیر اجرا تا ساختن نتیجه‌ای که روی آن می‌شود <span>اعتماد</span> کرد.</p>
-          <button class="welcome-enter" id="welcome-enter" type="button"><span>ورود به سایت</span><b>ENTER SITE ↗</b></button>
+    <div class="container">
+      <div class="content" id="welcome-content">
+        <div class="container-full">
+          <div class="animated hue" aria-hidden="true"></div>
+          <img class="backgroundImage" src="https://cdn.21st.dev/assets/mirror/7c/7cb8f3c46e2fedba57c13eaffd4a9dba0cf070b93190982934a3bb251badefe4.jpg" alt="نمایش سینمایی فضای کارگاه و اجرای عمرانی" onerror="this.style.display='none'">
+          <img class="boyImage" src="https://cdn.21st.dev/assets/mirror/14/146f5061f7c384fbff0ab8a5623c755228729d8ea6b2df0aa3e243f6a191a357.png" alt="شخصیت متحرک در فضای سه‌بعدی" onerror="this.style.display='none'">
+          <div class="container hallway-container">
+            <div class="cube">
+              <div class="face top"></div><div class="face bottom"></div>
+              <div class="face left text"><p>حنیف ایرانیان برای هر <span>پروژه</span>، مسیر اجرای دقیق و ایمن را از اولین <span>بررسی</span> تا شروع عملیات طراحی می‌کند.</p></div>
+              <div class="face right text"><p>از <span>گودبرداری</span> و تحکیم خاک تا مقاوم‌سازی اسکلت و اجرای سازه؛ هر حرکت با <span>دقت</span> و <span>اعتماد</span> شکل می‌گیرد.</p></div>
+              <div class="face front"></div>
+              <div class="face back text"><p>اینجا، اجرای عمرانی فقط ساختن نیست؛ ساختن نتیجه‌ای است که می‌شود روی آن <span>اعتماد</span> کرد.</p></div>
+            </div>
+          </div>
+          <div class="container-reflect hallway-container" aria-hidden="true">
+            <div class="cube">
+              <div class="face top"></div><div class="face bottom"></div>
+              <div class="face left text"><p>حنیف ایرانیان برای هر پروژه، مسیر اجرای دقیق و ایمن را طراحی می‌کند.</p></div>
+              <div class="face right text"><p>گودبرداری · تحکیم خاک · مقاوم‌سازی · اجرای سازه</p></div>
+              <div class="face front"></div><div class="face back text"><p>دقت در بررسی، نظم در اجرا.</p></div>
+            </div>
+          </div>
+          <div class="welcome-overlay">
+            <span class="welcome-kicker">WELCOME / خوش آمدید</span>
+            <h1 id="welcome-title">به حنیف ایرانیان<br><em>خوش آمدید.</em></h1>
+            <p>یک ورود سینمایی به دنیای اجرای دقیق، ایمن و مهندسی‌شده.</p>
+            <button class="welcome-enter" id="welcome-enter" type="button"><span>ورود به سایت</span><b>ENTER SITE ↗</b></button>
+          </div>
         </div>
-        <div class="welcome-gate-media" data-welcome-depth="0.72"><div class="welcome-media-back"><img src="assets/images/capabilities-cutting.jpg" alt="تصویر نمایشی کارگاه مهندسی و ساخت"></div><div class="welcome-media-front"><img src="assets/images/rebar.jpg" alt="تصویر نمایشی آرماتوربندی سازه"></div><span>ENGINEERING<br>MEETS EXECUTION</span><b class="welcome-media-index">۰۱ / ۰۵</b></div>
       </div>
-      <div class="welcome-gate-footer"><span>گودبرداری · تحکیم خاک · مقاوم‌سازی · اجرای اسکلت · برش بتن</span><span>تمام ایران / ALL IRAN</span></div>
     </div>
   </section>
 
@@ -110,5 +124,6 @@
   <script src="assets/js/anime.min.js?v=welcome-1"></script>
   <script src="script.js?v=welcome-1"></script>
   <script src="poem-animation.js?v=1"></script>
+  <script src="welcome-poem.js?v=1"></script>
 </body>
 </html>
