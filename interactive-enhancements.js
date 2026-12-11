@@ -4,7 +4,7 @@
   const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
   const fa = n => String(n).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
   const fmt = n => fa(new Intl.NumberFormat('en-US').format(n));
-  fetch('interactive-enhancements.html?v=20261211-2', { cache: 'no-store' })
+  fetch('interactive-enhancements.html?v=20261211-3', { cache: 'no-store' })
     .then(r => { if (!r.ok) throw new Error('enhancements unavailable'); return r.text(); })
     .then(html => { mount.innerHTML = html; init(); })
     .catch(() => { mount.innerHTML = '<p class="ix-load-error">بخش‌های تعاملی تکمیلی در حال آماده‌سازی هستند.</p>'; });
