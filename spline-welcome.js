@@ -9,6 +9,12 @@ async function loadSplineScene() {
   const stage = document.getElementById('spline-stage');
   const spotlight = document.querySelector('.spline-spotlight');
   if (!canvas || !stage) return;
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const mobileDevice = window.matchMedia('(max-width: 820px)').matches || navigator.connection?.saveData === true;
+  if (mobileDevice || reduceMotion) {
+    stage.classList.add('spline-mobile-mode');
+    return;
+  }
 
   const resizeCanvas = (app) => {
     const rect = stage.getBoundingClientRect();
