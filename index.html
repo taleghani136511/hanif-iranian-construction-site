@@ -29,6 +29,7 @@
   <link rel="stylesheet" href="poem-animation.css?v=20261211">
   <link rel="stylesheet" href="spline-welcome.css?v=5">
   <link rel="stylesheet" href="interactive-welcome.css?v=1">
+  <link rel="stylesheet" href="interactive-enhancements.css?v=20261211-1">
   <noscript><style>.preloader,.welcome-gate{display:none}</style></noscript>
 </head>
 <body>
@@ -108,6 +109,7 @@
 
 
     <section class="faq-section" id="faq"><div class="section faq-inner"><div class="section-heading compact"><div><span class="section-kicker">FAQ / 06</span><h2>پاسخ به پرسش‌های<br><em>پروژه شما.</em></h2></div><p>پیش از شروع بررسی، پاسخ پرسش‌های رایج درباره محدوده فعالیت، اطلاعات لازم و روند هماهنگی را ببینید.</p></div><div class="faq-list"><details><summary>آیا در تمام ایران پروژه می‌پذیرید؟<span>+</span></summary><p>محدوده فعالیت اعلام‌شده شرکت سراسر ایران است. امکان اجرای هر پروژه پس از بررسی شهر، شرایط محل، حجم عملیات و نیازهای اجرایی مشخص می‌شود.</p></details><details><summary>برای دریافت برآورد اولیه چه اطلاعاتی لازم است؟<span>+</span></summary><p>شهر پروژه، نوع عملیات، تصاویر محل، نقشه‌های موجود، ابعاد تقریبی کار و زمان موردنظر را ارسال کنید.</p></details><details><summary>آیا امکان بازدید از محل پروژه وجود دارد؟<span>+</span></summary><p>در صورت نیاز پروژه، بازدید از محل پس از بررسی اطلاعات اولیه و هماهنگی با کارفرما در روند همکاری قرار می‌گیرد.</p></details><details><summary>قیمت گودبرداری، تحکیم خاک یا برش بتن چگونه مشخص می‌شود؟<span>+</span></summary><p>هزینه به نوع و حجم عملیات، شرایط زمین یا سازه، دسترسی، روش اجرا، تجهیزات موردنیاز و زمان‌بندی پروژه وابسته است.</p></details></div></div></section>
+    <div id="interactive-enhancements-mount" aria-live="polite"></div>
     <section class="contact-section" id="contact"><div class="contact-intro"><span class="section-kicker">START A PROJECT / 06</span><h2>درباره پروژه‌تان<br><em>با ما صحبت کنید.</em></h2><p>برای بررسی اولیه، اطلاعات پروژه و راه ارتباطی خود را ارسال کنید. این فرم تا زمان ثبت شماره واتساپ، نمایشی باقی می‌ماند.</p></div><form class="contact-form" id="project-form" aria-label="فرم درخواست پروژه"><div class="form-row"><label>نام و نام خانوادگی<input name="name" required placeholder="نام شما" autocomplete="name"></label><label>نام شرکت یا مجموعه<input name="company" placeholder="نام شرکت، در صورت وجود" autocomplete="organization"></label></div><div class="form-row"><label>شماره تماس<input name="phone" type="tel" required placeholder="09xxxxxxxxx" autocomplete="tel"></label><label>شهر پروژه<input name="city" required placeholder="شهر و محل پروژه"></label></div><div class="form-row"><label>نوع سازه<select name="structure"><option value="">انتخاب نوع سازه</option><option>اسکلت فلزی</option><option>اسکلت بتنی</option><option>سازه موجود</option><option>سایر</option></select></label><label>زمان احتمالی شروع<input name="start_date" type="text" placeholder="مثلاً یک ماه آینده"></label></div><div class="form-row"><label>ایمیل<input name="email" type="email" placeholder="ایمیل شما" autocomplete="email"></label><label>متراژ یا حجم تقریبی<input name="project_size" placeholder="در صورت اطلاع"></label></div><div class="form-row"><label>نوع عملیات<select name="service" required><option value="">انتخاب عملیات</option><option>گودبرداری</option><option>تحکیم خاک</option><option>مقاوم‌سازی اسکلت فلزی و بتنی</option><option>اجرای اسکلت فلزی و بتنی</option><option>برش بتن و عملیات تخصصی</option></select></label></div><label>شرح پروژه<textarea name="message" rows="4" placeholder="موقعیت پروژه، شرح عملیات، زمان‌بندی و توضیحات..."></textarea></label><label class="file-field">فایل‌های پروژه <input type="file" name="attachment" accept=".jpg,.jpeg,.png,.pdf"><span>تصویر، نقشه یا PDF — اختیاری</span></label><input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_term"><input type="hidden" name="utm_content"><input type="hidden" name="landing_page"><input type="hidden" name="referrer"><p class="form-demo-note"><span>نسخه نمایشی</span> شماره واتساپ شرکت هنوز تأیید نشده است.</p><button class="button button-accent" data-track="lead_form_submit" type="submit">آماده‌سازی درخواست <span>↗</span></button><p class="form-status" role="status" aria-live="polite"></p></form></section>
   </main>
 
@@ -117,5 +119,6 @@
   <script src="script.js?v=20261211"></script>
   <script src="poem-animation.js?v=20261211"></script>
   <script src="interactive-welcome.js?v=1"></script>
+  <script src="interactive-enhancements.js?v=20261211-1"></script>
 </body>
 </html>

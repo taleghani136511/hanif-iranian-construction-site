@@ -1,0 +1,73 @@
+<!-- Interactive growth modules: front-end demo-ready, backend hooks remain explicit. -->
+<section class="ix-section ix-estimator" id="estimator" aria-labelledby="estimator-title">
+  <div class="ix-heading"><span class="section-kicker">PROJECT ESTIMATOR / 07</span><h2 id="estimator-title">قبل از شروع،<br><em>یک تصویر اولیه بسازید.</em></h2><p>با چند انتخاب، بازه تقریبی عملیات و اطلاعات موردنیاز برای بررسی مهندسی را ببینید.</p></div>
+  <div class="ix-estimator-grid">
+    <form class="ix-card ix-estimator-form" id="estimator-form">
+      <label>نوع عملیات<select name="operation"><option value="excavation">گودبرداری</option><option value="stabilization">تحکیم خاک</option><option value="frame">اجرای اسکلت</option><option value="cutting">برش بتن</option></select></label>
+      <label>شهر پروژه<input name="city" placeholder="مثلاً تهران"></label>
+      <label>حجم یا متراژ تقریبی<input name="size" type="number" min="1" placeholder="مثلاً ۸۰۰"></label>
+      <label>زمان شروع<select name="start"><option>یک ماه آینده</option><option>سه ماه آینده</option><option>در حال بررسی</option></select></label>
+      <button class="button button-accent" type="submit">ساخت برآورد اولیه <span>↗</span></button>
+      <small>این نتیجه فقط برای جهت‌دهی اولیه است و جایگزین بررسی مهندسی و قیمت قطعی نیست.</small>
+    </form>
+    <article class="ix-card ix-estimator-result" id="estimator-result" aria-live="polite"><span class="ix-result-mark">۰۱</span><span class="section-kicker">INITIAL RANGE</span><h3>نوع عملیات را انتخاب کنید</h3><p>با تکمیل فرم، بازه تقریبی زمان، عوامل مؤثر و مدارک لازم نمایش داده می‌شود.</p><div class="ix-result-metrics"><div><b>—</b><span>زمان تقریبی</span></div><div><b>—</b><span>سطح بررسی</span></div></div><a href="#contact" class="arrow-link">درخواست بررسی تخصصی <span>↗</span></a></article>
+  </div>
+</section>
+
+<section class="ix-section ix-operation" id="operation-explorer" aria-labelledby="operation-title">
+  <div class="ix-heading"><span class="section-kicker">OPERATION EXPLORER / 08</span><h2 id="operation-title">روی سازه کلیک کنید،<br><em>مسیر اجرا را ببینید.</em></h2><p>هر نقطه، یک نوع عملیات و یک توضیح کوتاه از نقش آن در پروژه را باز می‌کند.</p></div>
+  <div class="ix-operation-grid"><div class="ix-building" aria-label="نمای تعاملی ساختمان"><div class="ix-ground"></div><button data-operation-hotspot="soil" style="--x:20%;--y:76%">خاک</button><button data-operation-hotspot="foundation" style="--x:46%;--y:68%">فونداسیون</button><button data-operation-hotspot="frame" style="--x:70%;--y:40%">اسکلت</button><button data-operation-hotspot="cutting" style="--x:52%;--y:20%">بازشو</button><div class="ix-column c1"></div><div class="ix-column c2"></div><div class="ix-column c3"></div><div class="ix-beam b1"></div><div class="ix-beam b2"></div></div><article class="ix-card ix-operation-detail" id="operation-detail"><span class="section-kicker">SELECT A LAYER</span><h3>ساختمان را به چند تصمیم اجرایی تبدیل کنید.</h3><p>از نمای روبه‌رو روی یکی از نقاط کلیک کنید تا خدمت مرتبط، ریسک اصلی و خروجی مرحله را ببینید.</p><ul><li>روش مناسب اجرا</li><li>تجهیزات موردنیاز</li><li>مدارک لازم برای بررسی</li></ul></article></div>
+</section>
+
+<section class="ix-section ix-before-after" id="before-after" aria-labelledby="before-after-title">
+  <div class="ix-heading"><span class="section-kicker">BEFORE / AFTER / 09</span><h2 id="before-after-title">تفاوت اجرا را<br><em>با حرکت دست ببینید.</em></h2><p>این اسلایدر نمونه، جایگزین مناسبی برای نمایش قبل و بعد پروژه‌های واقعی است.</p></div>
+  <div class="ix-ba-card"><div class="ix-ba-frame"><img src="assets/images/project-demolition.webp" alt="وضعیت اولیه پروژه" class="ix-ba-before"><div class="ix-ba-after-wrap"><img src="assets/images/hero-construction.webp" alt="وضعیت اجرای سازه" class="ix-ba-after"></div><input id="ba-range" type="range" min="8" max="92" value="52" aria-label="مقایسه قبل و بعد"><span class="ix-ba-label before">قبل</span><span class="ix-ba-label after">بعد</span></div><div class="ix-ba-meta"><span>نمونه چیدمان تعاملی</span><b id="ba-value">۵۲٪</b><span>با تصاویر واقعی پروژه جایگزین شود</span></div></div>
+</section>
+
+<section class="ix-section ix-process" id="interactive-process" aria-labelledby="interactive-process-title">
+  <div class="ix-heading"><span class="section-kicker">PROJECT JOURNEY / 10</span><h2 id="interactive-process-title">از مسئله تا اجرا،<br><em>هر مرحله یک خروجی دارد.</em></h2><p>مرحله فعال را انتخاب کنید تا مدارک لازم، تصمیم کلیدی و خروجی قابل تحویل را ببینید.</p></div>
+  <div class="ix-process-layout"><div class="ix-process-steps" role="tablist" aria-label="مراحل اجرای پروژه"><button class="active" role="tab" data-step="0">۰۱ <span>دریافت اطلاعات</span></button><button role="tab" data-step="1">۰۲ <span>بررسی فنی</span></button><button role="tab" data-step="2">۰۳ <span>پیشنهاد اجرایی</span></button><button role="tab" data-step="3">۰۴ <span>تجهیز و اجرا</span></button><button role="tab" data-step="4">۰۵ <span>کنترل و تحویل</span></button></div><article class="ix-card ix-process-detail" id="process-detail"><span class="section-kicker">STEP 01 / INPUT</span><h3>دریافت اطلاعات پروژه</h3><p>تصاویر، نقشه‌ها، موقعیت، حجم عملیات و زمان‌بندی اولیه جمع‌آوری می‌شود.</p><div class="ix-deliverable"><b>خروجی</b><span>پرونده اولیه پروژه برای بررسی تیم فنی</span></div></article></div>
+</section>
+
+<section class="ix-section ix-coverage" id="coverage" aria-labelledby="coverage-title">
+  <div class="ix-heading"><span class="section-kicker">COVERAGE / 11</span><h2 id="coverage-title">پروژه شما هرجا باشد،<br><em>بررسی از همین‌جا شروع می‌شود.</em></h2><p>شهر را انتخاب کنید تا مسیر هماهنگی و نوع خدمات قابل بررسی نمایش داده شود.</p></div>
+  <div class="ix-coverage-grid"><div class="ix-map" aria-label="نقشه شماتیک محدوده فعالیت"><span class="map-outline"></span><button data-city="تهران" style="--x:53%;--y:31%">تهران</button><button data-city="اصفهان" style="--x:45%;--y:51%">اصفهان</button><button data-city="شیراز" style="--x:47%;--y:69%">شیراز</button><button data-city="مشهد" style="--x:78%;--y:30%">مشهد</button><button data-city="تبریز" style="--x:26%;--y:19%">تبریز</button></div><article class="ix-card ix-city-detail" id="city-detail"><span class="section-kicker">ALL IRAN</span><h3>انتخاب شهر</h3><p>برای دیدن وضعیت هماهنگی و اطلاعات موردنیاز، یکی از نقاط نقشه را انتخاب کنید.</p><a class="arrow-link" href="#contact">شروع بررسی پروژه <span>↗</span></a></article></div>
+</section>
+
+<section class="ix-section ix-simulator" id="equipment-simulator" aria-labelledby="simulator-title">
+  <div class="ix-heading"><span class="section-kicker">EQUIPMENT / 12</span><h2 id="simulator-title">تجهیز متناسب،<br><em>انتخاب آگاهانه.</em></h2><p>یک شبیه‌ساز سبک برای توضیح نقش تجهیزات؛ انتخاب نهایی پس از بررسی شرایط واقعی کارگاه انجام می‌شود.</p></div>
+  <div class="ix-sim-grid"><div class="ix-sim-stage" id="sim-stage"><div class="ix-sim-ground"></div><div class="ix-machine excavator">▰<i></i></div><div class="ix-machine saw">◉</div><span class="ix-sim-tag">کارگاه / SITE</span></div><div class="ix-card ix-sim-controls"><label>نوع عملیات<select id="equipment-select"><option value="excavator">گودبرداری و خاکبرداری</option><option value="saw">برش بتن</option><option value="frame">اجرای اسکلت</option></select></label><div class="ix-sim-output" id="equipment-output"><b>بیل مکانیکی</b><span>برای شروع عملیات خاکی و آماده‌سازی محدوده</span></div><button class="button button-outline" id="run-simulator" type="button">اجرای شبیه‌ساز <span>↗</span></button></div></div>
+</section>
+
+<section class="ix-section ix-layers" id="building-layers" aria-labelledby="layers-title">
+  <div class="ix-heading"><span class="section-kicker">STRUCTURAL LAYERS / 13</span><h2 id="layers-title">سازه را لایه‌لایه<br><em>بررسی کنید.</em></h2><p>با انتخاب هر لایه، نقش آن در مسیر طراحی و اجرای پروژه را ببینید.</p></div>
+  <div class="ix-layer-explorer"><div class="ix-layer-stack"><button class="active" data-layer="roof">سقف</button><button data-layer="frame">اسکلت</button><button data-layer="foundation">فونداسیون</button><button data-layer="soil">زمین</button></div><article class="ix-card" id="layer-detail"><span class="section-kicker">LAYER 01</span><h3>سقف و جزئیات نهایی</h3><p>کنترل توالی اجرا، اتصالات و آماده‌سازی برای مراحل تکمیلی.</p></article></div>
+</section>
+
+<section class="ix-section ix-safety" id="safety-guide" aria-labelledby="safety-title">
+  <div class="ix-heading"><span class="section-kicker">SAFETY GUIDE / 14</span><h2 id="safety-title">ایمنی را<br><em>قابل مشاهده کنیم.</em></h2><p>روی نقاط کارگاه کلیک کنید تا یکی از اصول ایمنی توضیح داده شود.</p></div>
+  <div class="ix-safety-scene"><div class="ix-safety-worker">●<span></span></div><button data-safety="access" style="--x:18%;--y:70%">۱</button><button data-safety="edge" style="--x:76%;--y:24%">۲</button><button data-safety="ppe" style="--x:48%;--y:45%">۳</button><article class="ix-card" id="safety-detail"><span class="section-kicker">CLICK A HOTSPOT</span><h3>نکته ایمنی کارگاه</h3><p>تجهیزات حفاظت فردی، مسیر ماشین‌آلات و محدوده‌های خطر باید قبل از شروع کار مشخص شوند.</p></article></div>
+</section>
+
+<section class="ix-section ix-dashboard" id="client-dashboard" aria-labelledby="dashboard-title">
+  <div class="ix-heading"><span class="section-kicker">CLIENT PREVIEW / 15</span><h2 id="dashboard-title">پیش‌نمایش داشبورد<br><em>برای مشتری پروژه.</em></h2><p>این نسخه نمایشی، ساختار محصول آینده برای گزارش پیشرفت، تصاویر روزانه و مدارک پروژه را نشان می‌دهد.</p></div>
+  <div class="ix-dashboard-card"><div class="ix-progress-ring"><b>۶۴٪</b><span>پیشرفت نمونه</span></div><div class="ix-dashboard-list"><div><span>مرحله فعلی</span><b>اجرای اسکلت</b></div><div><span>آخرین گزارش</span><b>امروز / ۱۴:۳۰</b></div><div><span>گزارش بعدی</span><b>کنترل اتصالات</b></div></div><div class="ix-dashboard-actions"><button type="button" data-dashboard="report">گزارش روزانه</button><button type="button" data-dashboard="photos">تصاویر کارگاه</button><button type="button" data-dashboard="docs">مدارک پروژه</button></div><p class="ix-demo-badge">پیش‌نمایش محصول — برای استفاده واقعی به ورود مشتری و پایگاه داده نیاز دارد.</p></div>
+</section>
+
+<section class="ix-section ix-wizard-section" id="project-wizard" aria-labelledby="wizard-title">
+  <div class="ix-heading"><span class="section-kicker">PROJECT INTAKE / 17</span><h2 id="wizard-title">درخواست پروژه،<br><em>مرحله‌به‌مرحله.</em></h2><p>فرم چندمرحله‌ای اطلاعات را کم‌کم می‌گیرد و پیش‌نویس را در مرورگر نگه می‌دارد.</p></div>
+  <form class="ix-card ix-wizard" id="project-wizard-form">
+    <div class="ix-wizard-progress"><span class="active">۱</span><i></i><span>۲</span><i></i><span>۳</span></div>
+    <div class="ix-wizard-step active" data-wizard-step="0"><h3>نوع پروژه</h3><label>عملیات اصلی<select name="wizard_service"><option>گودبرداری</option><option>تحکیم خاک</option><option>اجرای اسکلت</option><option>برش بتن</option></select></label><label>شهر پروژه<input name="wizard_city" placeholder="شهر را وارد کنید"></label></div>
+    <div class="ix-wizard-step" data-wizard-step="1"><h3>ابعاد و زمان</h3><label>متراژ یا حجم تقریبی<input name="wizard_size" type="number" placeholder="مثلاً ۸۰۰"></label><label>زمان احتمالی شروع<select name="wizard_start"><option>در حال بررسی</option><option>یک ماه آینده</option><option>سه ماه آینده</option></select></label></div>
+    <div class="ix-wizard-step" data-wizard-step="2"><h3>راه ارتباطی</h3><label>نام و شماره تماس<input name="wizard_contact" placeholder="نام / ۰۹xxxxxxxxx"></label><label>توضیح کوتاه<textarea name="wizard_note" rows="3" placeholder="مهم‌ترین نیاز پروژه..."></textarea></label><small>پس از تأیید شماره شرکت، این فرم به ارسال واقعی متصل می‌شود.</small></div>
+    <div class="ix-wizard-actions"><button class="button button-outline" type="button" id="wizard-prev">مرحله قبل</button><button class="button button-accent" type="button" id="wizard-next">مرحله بعد <span>↗</span></button></div><p class="ix-wizard-status" id="wizard-status" role="status"></p>
+  </form>
+</section>
+
+<section class="ix-section ix-image-intake" id="image-intake" aria-labelledby="image-intake-title">
+  <div class="ix-heading"><span class="section-kicker">IMAGE INTAKE / 18</span><h2 id="image-intake-title">یک تصویر بفرستید،<br><em>بررسی را مرتب‌تر شروع کنید.</em></h2><p>این نسخه فقط دسته‌بندی اولیه سمت مرورگر را انجام می‌دهد و جایگزین نظر مهندس نیست.</p></div>
+  <div class="ix-card ix-image-check"><label class="ix-upload-zone">تصویر کارگاه یا سازه را انتخاب کنید<input id="site-photo" type="file" accept="image/*"><span>JPG / PNG — فقط در همین مرورگر</span></label><div id="image-check-result" class="ix-image-result"><b>هنوز تصویری انتخاب نشده است.</b><span>پس از انتخاب، پیشنهاد می‌کنیم تصویر را همراه با توضیح و موقعیت پروژه ارسال کنید.</span></div></div>
+</section>
+
+<section class="ix-section ix-share" id="share-project" aria-labelledby="share-title"><div class="ix-heading"><span class="section-kicker">SHARE / 16</span><h2 id="share-title">یک نتیجه خوب را<br><em>ساده به اشتراک بگذارید.</em></h2><p>فیلترها، برآورد و صفحه پروژه می‌توانند به لینک اختصاصی تبدیل شوند.</p></div><div class="ix-share-card"><input id="share-url" readonly value="https://taleghani136511.github.io/hanif-iranian-construction-site/#estimator"><button class="button button-accent" id="copy-share" type="button">کپی لینک اشتراک <span>↗</span></button><span id="share-status" role="status"></span></div></section>
