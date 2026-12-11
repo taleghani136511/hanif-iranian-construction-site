@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://taleghani136511.github.io/hanif-iranian-construction-site/sitemap.xml

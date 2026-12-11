@@ -6,16 +6,16 @@
 
 | فایل محلی | موضوع | منبع | لینک منبع | مجوز |
 |---|---|---|---|---|
-| `hero-construction.jpg` | کارگاه ساختمانی و آرماتوربندی | Unsplash — photo ID `1504307651254-35680f356dfd` | https://images.unsplash.com/photo-1504307651254-35680f356dfd | Unsplash License |
-| `service-demolition.jpg` | بیل مکانیکی در حال تخریب ساختمان | Pexels — photo ID `20609255` | https://www.pexels.com/photo/20609255/ | Pexels License |
-| `service-wire-saw.jpg` | دستگاه سیم‌برش الماسه | Pexels — photo ID `21366138` | https://www.pexels.com/photo/21366138/ | Pexels License |
-| `service-wall-saw.jpg` | برش بتن با دستگاه | Pexels — photo ID `7562955` | https://www.pexels.com/photo/7562955/ | Pexels License |
-| `rebar.jpg` | آرماتوربندی سازه | Unsplash — photo ID `1531834685032-c34bf0d84c77` | https://images.unsplash.com/photo-1531834685032-c34bf0d84c77 | Unsplash License |
-| `capabilities-cutting.jpg` | برش بتن در کارگاه | Pexels — photo ID `15392937` | https://www.pexels.com/photo/15392937/ | Pexels License |
-| `project-demolition.jpg` | سازه تخریب‌شده (نمونه) | Pexels — photo ID `38975495` | https://www.pexels.com/photo/38975495/ | Pexels License |
-| `project-cutting.jpg` | برش بتن (نمونه) | Pexels — photo ID `33484882` | https://www.pexels.com/photo/33484882/ | Pexels License |
-| `about-engineering.jpg` | نقشه اجرایی و فرد در حال بررسی | Unsplash — photo ID `1503387762-592deb58ef4e` | https://images.unsplash.com/photo-1503387762-592deb58ef4e | Unsplash License |
-| `service-earthworks.jpg` | بیل مکانیکی در حال خاک‌برداری | Unsplash — انتخاب‌شده از نتایج جست‌وجوی Excavation؛ صفحه دقیق عکس در این بسته ثبت نشده است | https://unsplash.com/s/photos/excavation | Unsplash License |
+| `hero-construction.webp` | کارگاه ساختمانی و آرماتوربندی | Unsplash — photo ID `1504307651254-35680f356dfd` | https://images.unsplash.com/photo-1504307651254-35680f356dfd | Unsplash License |
+| `service-demolition.webp` | بیل مکانیکی در حال تخریب ساختمان | Pexels — photo ID `20609255` | https://www.pexels.com/photo/20609255/ | Pexels License |
+| `service-wire-saw.webp` | دستگاه سیم‌برش الماسه | Pexels — photo ID `21366138` | https://www.pexels.com/photo/21366138/ | Pexels License |
+| `service-wall-saw.webp` | برش بتن با دستگاه | Pexels — photo ID `7562955` | https://www.pexels.com/photo/7562955/ | Pexels License |
+| `rebar.webp` | آرماتوربندی سازه | Unsplash — photo ID `1531834685032-c34bf0d84c77` | https://images.unsplash.com/photo-1531834685032-c34bf0d84c77 | Unsplash License |
+| `capabilities-cutting.webp` | برش بتن در کارگاه | Pexels — photo ID `15392937` | https://www.pexels.com/photo/15392937/ | Pexels License |
+| `project-demolition.webp` | سازه تخریب‌شده (نمونه) | Pexels — photo ID `38975495` | https://www.pexels.com/photo/38975495/ | Pexels License |
+| `project-cutting.webp` | برش بتن (نمونه) | Pexels — photo ID `33484882` | https://www.pexels.com/photo/33484882/ | Pexels License |
+| `about-engineering.webp` | نقشه اجرایی و فرد در حال بررسی | Unsplash — photo ID `1503387762-592deb58ef4e` | https://images.unsplash.com/photo-1503387762-592deb58ef4e | Unsplash License |
+| `service-earthworks.webp` | بیل مکانیکی در حال خاک‌برداری | Unsplash — انتخاب‌شده از نتایج جست‌وجوی Excavation؛ صفحه دقیق عکس در این بسته ثبت نشده است | https://unsplash.com/s/photos/excavation | Unsplash License |
 
 مجوزها:
 - Unsplash License: https://unsplash.com/license

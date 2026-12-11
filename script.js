@@ -8,16 +8,27 @@ const welcomeGate = $("#welcome-gate");
 const welcomeEnter = $("#welcome-enter");
 if (welcomeGate) {
   document.body.classList.add("welcome-gate-active");
-  requestAnimationFrame(() => welcomeGate.classList.add("welcome-gate-ready"));
+  requestAnimationFrame(() => { welcomeGate.classList.add("welcome-gate-ready"); welcomeEnter?.focus({preventScroll:true}); });
   const enterSite = () => {
     welcomeGate.classList.add("is-leaving");
     document.body.classList.remove("welcome-gate-active");
     const welcomeReducedMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
-    window.setTimeout(() => welcomeGate.remove(), welcomeReducedMotion ? 0 : 680);
+    window.setTimeout(() => { welcomeGate.remove(); document.querySelector("#top")?.focus?.({preventScroll:true}); }, welcomeReducedMotion ? 0 : 680);
   };
   welcomeEnter?.addEventListener("click", enterSite);
   welcomeEnter?.addEventListener("keydown", event => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); enterSite(); } });
+  document.addEventListener("keydown", event => { if (event.key === "Escape" && document.body.contains(welcomeGate)) enterSite(); }, {once:false});
 }
+const welcomeStage = $("#spline-stage");
+const welcomeSpotlight = $(".spline-spotlight");
+welcomeStage?.addEventListener("pointermove", event => {
+  if (!welcomeSpotlight || event.pointerType === "touch") return;
+  const rect = welcomeStage.getBoundingClientRect();
+  welcomeSpotlight.style.left = `${event.clientX - rect.left}px`;
+  welcomeSpotlight.style.top = `${event.clientY - rect.top}px`;
+  welcomeSpotlight.style.opacity = "1";
+});
+welcomeStage?.addEventListener("pointerleave", () => { if (welcomeSpotlight) welcomeSpotlight.style.opacity = "0"; });
 
 const referenceThumbs = $$(".reference-thumb");
 const heroReferenceImage = $("#hero-reference-image");
@@ -77,11 +88,11 @@ if (motionApi && !reducedMotion) {
 }
 
 const serviceData = [
-  {kicker:"EXCAVATION",title:"گودبرداری",alt:"بیل مکانیکی در کارگاه عمرانی",desc:"برنامه‌ریزی و اجرای گودبرداری با توجه به شرایط زمین، دسترسی کارگاه، عمق عملیات و الزامات ایمنی پروژه.",image:"assets/images/service-earthworks.jpg"},
-  {kicker:"SOIL STABILIZATION",title:"تحکیم خاک",alt:"عملیات عمرانی و آماده‌سازی کارگاه",desc:"بررسی شرایط خاک و انتخاب روش مناسب برای پایدارسازی و تحکیم، با تأمین و تجهیز متناسب با نیاز واقعی پروژه.",image:"assets/images/capabilities-cutting.jpg"},
-  {kicker:"STRUCTURAL STRENGTHENING",title:"مقاوم‌سازی اسکلت",alt:"آرماتوربندی سازه برای مقاوم‌سازی",desc:"اجرای عملیات مقاوم‌سازی در سازه‌های فلزی و بتنی بر اساس نقشه‌ها، جزئیات اجرایی و شرایط موجود سازه.",image:"assets/images/rebar.jpg"},
-  {kicker:"STEEL & CONCRETE FRAME",title:"اجرای اسکلت فلزی و بتنی",alt:"آرماتوربندی و اجرای سازه",desc:"هماهنگی و اجرای اسکلت فلزی و بتنی با تمرکز بر توالی عملیات، دقت اجرا و الزامات ایمنی کارگاه.",image:"assets/images/hero-construction.jpg"},
-  {kicker:"CONCRETE CUTTING",title:"برش بتن و عملیات تخصصی",alt:"اپراتور در حال برش بتن با دستگاه",desc:"برش دقیق بتن و ایجاد بازشو در اجزای سازه‌ای با انتخاب روش، تیغه و تجهیزات متناسب با عمق و شرایط اجرایی.",image:"assets/images/service-wall-saw.jpg"}
+  {kicker:"EXCAVATION",title:"گودبرداری",alt:"بیل مکانیکی در کارگاه عمرانی",desc:"برنامه‌ریزی و اجرای گودبرداری با توجه به شرایط زمین، دسترسی کارگاه، عمق عملیات و الزامات ایمنی پروژه.",image:"assets/images/service-earthworks.webp"},
+  {kicker:"SOIL STABILIZATION",title:"تحکیم خاک",alt:"عملیات عمرانی و آماده‌سازی کارگاه",desc:"بررسی شرایط خاک و انتخاب روش مناسب برای پایدارسازی و تحکیم، با تأمین و تجهیز متناسب با نیاز واقعی پروژه.",image:"assets/images/capabilities-cutting.webp"},
+  {kicker:"STRUCTURAL STRENGTHENING",title:"مقاوم‌سازی اسکلت",alt:"آرماتوربندی سازه برای مقاوم‌سازی",desc:"اجرای عملیات مقاوم‌سازی در سازه‌های فلزی و بتنی بر اساس نقشه‌ها، جزئیات اجرایی و شرایط موجود سازه.",image:"assets/images/rebar.webp"},
+  {kicker:"STEEL & CONCRETE FRAME",title:"اجرای اسکلت فلزی و بتنی",alt:"آرماتوربندی و اجرای سازه",desc:"هماهنگی و اجرای اسکلت فلزی و بتنی با تمرکز بر توالی عملیات، دقت اجرا و الزامات ایمنی کارگاه.",image:"assets/images/hero-construction.webp"},
+  {kicker:"CONCRETE CUTTING",title:"برش بتن و عملیات تخصصی",alt:"اپراتور در حال برش بتن با دستگاه",desc:"برش دقیق بتن و ایجاد بازشو در اجزای سازه‌ای با انتخاب روش، تیغه و تجهیزات متناسب با عمق و شرایط اجرایی.",image:"assets/images/service-wall-saw.webp"}
 ];
 const animateMotion = (target, properties) => {
   if (!motionApi || reducedMotion) {
