@@ -70,14 +70,30 @@
     }));
 
     const equipment = {
-      excavator: ['بیل مکانیکی', 'برای شروع عملیات خاکی و آماده‌سازی محدوده', 'translateX(0) rotate(0deg)'],
-      saw: ['دستگاه برش بتن', 'برای برش دقیق و ایجاد بازشو با کنترل مسیر اجرا', 'translateX(180px) rotate(-8deg)'],
-      frame: ['تجهیز اجرای اسکلت', 'برای هماهنگی نصب، آرماتوربندی و توالی عملیات', 'translateX(90px) rotate(8deg)']
+      excavator: { title:'بیل مکانیکی', desc:'برای شروع عملیات خاکی و آماده‌سازی محدوده', icon:'▰', transform:'translateX(0) rotate(0deg)', motion:'translateX(42px)' },
+      saw: { title:'دستگاه برش بتن', desc:'برای برش دقیق و ایجاد بازشو با کنترل مسیر اجرا', icon:'◉', transform:'translateX(0) rotate(-8deg)', motion:'translateX(-38px)' },
+      frame: { title:'تجهیز اجرای اسکلت', desc:'برای هماهنگی نصب، آرماتوربندی و توالی عملیات', icon:'▣', transform:'translateX(0) rotate(8deg)', motion:'translateY(-28px)' }
     };
-    const select = $('#equipment-select'); const machine = $('.ix-machine.excavator');
-    const updateEquipment = () => { const item = equipment[select.value]; $('#equipment-output').innerHTML = `<b>${item[0]}</b><span>${item[1]}</span>`; machine.textContent = select.value === 'saw' ? '◉' : select.value === 'frame' ? '▣' : '▰'; machine.style.transform = item[2]; machine.className = `ix-machine ${select.value}`; };
-    select?.addEventListener('change', updateEquipment); $('#run-simulator')?.addEventListener('click', () => { updateEquipment(); machine.animate([{transform:itemTransform(select.value)}, {transform:`${itemTransform(select.value)} translateX(35px)`, offset:.5}, {transform:itemTransform(select.value)}], {duration:1300, easing:'cubic-bezier(.2,.9,.2,1)'}); });
-    function itemTransform(key) { return equipment[key]?.[2] || 'translateX(0)'; }
+    const select = $('#equipment-select'); const machine = $('#equipment-machine'); const simStage = $('#sim-stage'); const runButton = $('#run-simulator'); const status = $('#equipment-status'); const state = $('#equipment-state');
+    const setEquipment = (key, announce = true) => {
+      const item = equipment[key] || equipment.excavator; if (!select || !machine) return item;
+      machine.getAnimations?.().forEach(animation => animation.cancel());
+      machine.className = `ix-machine ${key}`; machine.textContent = item.icon; machine.style.transform = item.transform;
+      $('#equipment-output').innerHTML = `<b>${item.title}</b><span>${item.desc}</span>`;
+      if (announce && status) status.textContent = `${item.title} انتخاب شد.`;
+      if (state) state.textContent = 'آماده اجرا';
+      return item;
+    };
+    select?.addEventListener('change', () => setEquipment(select.value));
+    runButton?.addEventListener('click', () => {
+      const key = select?.value || 'excavator'; const item = setEquipment(key, false); if (!machine) return;
+      machine.getAnimations?.().forEach(animation => animation.cancel());
+      if (reduced) { if (status) status.textContent = `${item.title} آماده نمایش است.`; if (state) state.textContent = 'نمایش سریع'; return; }
+      runButton.disabled = true; simStage?.classList.add('is-running'); if (state) state.textContent = 'در حال اجرا…'; if (status) status.textContent = `شبیه‌سازی ${item.title} در حال اجراست.`;
+      const animation = machine.animate([{transform:item.transform}, {transform:`${item.transform} ${item.motion}`, offset:.5}, {transform:item.transform}], {duration:1300, easing:'cubic-bezier(.2,.9,.2,1)'});
+      animation.finished.catch(() => {}).finally(() => { runButton.disabled = false; simStage?.classList.remove('is-running'); if (state) state.textContent = 'اجرا کامل شد'; if (status) status.textContent = `${item.title} آماده اجرای دوباره است.`; });
+    });
+    setEquipment(select?.value || 'excavator', false);
 
     const layerContent = {
       roof: ['LAYER 01', 'سقف و جزئیات نهایی', 'کنترل توالی اجرا، اتصالات و آماده‌سازی برای مراحل تکمیلی.'],
