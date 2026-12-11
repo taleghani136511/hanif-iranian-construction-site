@@ -20,32 +20,28 @@
   <link rel="stylesheet" href="partners.css">
   <link rel="stylesheet" href="motion.css?v=welcome-1">
   <link rel="stylesheet" href="poem-animation.css?v=1">
-  <link rel="stylesheet" href="endless-welcome.css?v=1">
+  <link rel="stylesheet" href="spline-welcome.css?v=1">
   <noscript><style>.preloader,.welcome-gate{display:none}</style></noscript>
 </head>
 <body>
   <!-- لوگوی رسمی شرکت پس از دریافت فایل لوگو جایگزین می‌شود. -->
   <div class="preloader" aria-hidden="true"><span class="preloader-mark">ح<span>+</span></span><span class="preloader-line"></span></div>
 
-  <section class="welcome-gate endless-root" id="welcome-gate" aria-labelledby="welcome-title">
-    <div class="endless-scene"><div class="endless-world" id="endless-world">
-      <div class="endless-plane"><img src="assets/images/hero-construction.jpg" alt="اجرای سازه" loading="eager"></div>
-      <div class="endless-plane"><img src="assets/images/project-cutting.jpg" alt="برش بتن" loading="eager"></div>
-      <div class="endless-plane"><img src="assets/images/rebar.jpg" alt="آرماتوربندی" loading="eager"></div>
-      <div class="endless-plane"><img src="assets/images/capabilities-cutting.jpg" alt="عملیات عمرانی" loading="eager"></div>
-      <div class="endless-plane"><img src="assets/images/service-earthworks.jpg" alt="گودبرداری" loading="eager"></div>
-      <div class="endless-plane"><img src="assets/images/service-wall-saw.jpg" alt="برش دیوار بتنی" loading="eager"></div>
-      <div class="endless-plane"><img src="assets/images/about-engineering.jpg" alt="مهندسی و ساخت" loading="eager"></div>
-      <div class="endless-plane"><img src="assets/images/project-demolition.jpg" alt="عملیات تخریب" loading="eager"></div>
-      <div class="endless-plane"><img src="assets/images/service-wire-saw.jpg" alt="برش تخصصی بتن" loading="eager"></div>
-      <div class="endless-plane"><img src="assets/images/service-demolition.jpg" alt="تجهیزات عمرانی" loading="eager"></div>
-      <div class="endless-plane"><img src="assets/images/hero-construction.jpg" alt="ساخت و اجرا" loading="eager"></div>
-      <div class="endless-plane"><img src="assets/images/rebar.jpg" alt="اجرای اسکلت" loading="eager"></div>
-    </div></div>
-    <div class="endless-colorwash" aria-hidden="true"></div>
-    <h1 class="endless-title" id="welcome-title">حنیف ایرانیان <span>؛ ساختن رو به جلو</span></h1>
-    <div class="endless-footer"><span class="endless-globe" aria-hidden="true">◎</span><p class="endless-caption">مهندسی دقیق · اجرای مطمئن · سراسر ایران</p></div>
-    <div class="endless-welcome-copy"><b>WELCOME / خوش آمدید</b><strong>هر تصویر، یک قدم<br>به سوی <em>ساختن.</em></strong><button class="welcome-enter" id="welcome-enter" type="button"><span>ورود به سایت</span><b>ENTER SITE ↗</b></button></div>
+  <section class="welcome-gate spline-welcome" id="welcome-gate" aria-labelledby="welcome-title">
+    <div class="spline-card">
+      <div class="spline-spotlight" aria-hidden="true"></div>
+      <div class="spline-copy">
+        <span class="spline-kicker">HANIF IRANIAN / 01</span>
+        <h1 id="welcome-title">ساختن<br><em>رو به جلو.</em></h1>
+        <p>به شرکت مهندسی و ساخت حنیف ایرانیان خوش آمدید؛ جایی که طراحی دقیق، اجرای ایمن و تجربه عمرانی در یک مسیر قرار می‌گیرند.</p>
+        <div class="spline-tags"><span>گودبرداری</span><span>مقاوم‌سازی</span><span>اجرای سازه</span></div>
+        <button class="welcome-enter" id="welcome-enter" type="button"><span>ورود به سایت</span><b>ENTER SITE ↗</b></button>
+      </div>
+      <div class="spline-stage" id="spline-stage">
+        <canvas id="spline-canvas" aria-label="صحنه سه‌بعدی تعاملی حنیف ایرانیان"></canvas>
+        <div class="spline-stage-label"><b>INTERACTIVE 3D</b><span>حرکت موس را امتحان کنید</span></div>
+      </div>
+    </div>
   </section>
 
   <header class="site-header" id="top">
@@ -110,6 +106,6 @@
   <script src="assets/js/anime.min.js?v=welcome-1"></script>
   <script src="script.js?v=welcome-1"></script>
   <script src="poem-animation.js?v=1"></script>
-  <script src="endless-welcome.js?v=1"></script>
+  <script type="module" src="spline-welcome.js?v=1"></script>
 </body>
 </html>
