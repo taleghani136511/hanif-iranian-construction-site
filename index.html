@@ -28,31 +28,30 @@
   <link rel="stylesheet" href="motion.css?v=20261211">
   <link rel="stylesheet" href="poem-animation.css?v=20261211">
   <link rel="stylesheet" href="spline-welcome.css?v=5">
+  <link rel="stylesheet" href="interactive-welcome.css?v=1">
   <noscript><style>.preloader,.welcome-gate{display:none}</style></noscript>
 </head>
 <body>
   <!-- لوگوی رسمی شرکت پس از دریافت فایل لوگو جایگزین می‌شود. -->
   <div class="preloader" aria-hidden="true"><span class="preloader-mark">ح<span>+</span></span><span class="preloader-line"></span></div>
 
-  <section class="welcome-gate spline-welcome" id="welcome-gate" aria-labelledby="welcome-title">
-    <div class="spline-card">
-      <div class="spline-copy">
-        <span class="spline-kicker">HANIF IRANIAN / 01</span>
-        <h1 id="welcome-title">ساختن<br><em>رو به جلو.</em></h1>
-        <p>به شرکت مهندسی و ساخت حنیف ایرانیان خوش آمدید؛ جایی که طراحی دقیق، اجرای ایمن و تجربه عمرانی در یک مسیر قرار می‌گیرند.</p>
-        <div class="spline-tags"><span>گودبرداری</span><span>مقاوم‌سازی</span><span>اجرای سازه</span></div>
-        <button class="welcome-enter" id="welcome-enter" type="button"><span>ورود به سایت</span><b>ENTER SITE ↗</b></button>
-      </div>
-      <div class="spline-stage" id="spline-stage">
-        <div class="spline-photo-stack" aria-hidden="true">
-          <img class="spline-photo spline-photo-a" src="assets/images/hero-construction.webp" srcset="assets/images/hero-construction-mobile.webp 720w, assets/images/hero-construction.webp 1400w" sizes="(max-width: 820px) 92vw, 60vw" alt="" fetchpriority="high" decoding="async">
-          <img class="spline-photo spline-photo-b" src="assets/images/rebar.webp" srcset="assets/images/rebar-mobile.webp 720w, assets/images/rebar.webp 1400w" sizes="(max-width: 820px) 70vw, 50vw" alt="" loading="lazy" decoding="async">
-          <img class="spline-photo spline-photo-c" src="assets/images/project-cutting.webp" srcset="assets/images/project-cutting-mobile.webp 720w, assets/images/project-cutting.webp 1400w" sizes="(max-width: 820px) 70vw, 50vw" alt="" loading="lazy" decoding="async">
+  <section class="welcome-gate interactive-welcome" id="welcome-gate" aria-labelledby="welcome-title">
+    <div class="iw-glow iw-glow-a" aria-hidden="true"></div><div class="iw-glow iw-glow-b" aria-hidden="true"></div>
+    <div class="iw-topbar"><span class="iw-logo">ح<span>+</span></span><span>HANIF IRANIAN / 01</span><i>⋯</i></div>
+    <div class="iw-content">
+      <div class="iw-copy"><span class="iw-kicker">ENGINEERING / CONSTRUCTION</span><h1 id="welcome-title">ساختن<br><em>رو به جلو.</em></h1><p>اجرای دقیق، ایمن و قابل اتکا برای پروژه‌هایی که آینده را می‌سازند.</p><div class="iw-pills"><span>گودبرداری</span><span>مقاوم‌سازی</span><span>اسکلت</span></div></div>
+      <div class="iw-carousel" id="iw-carousel" aria-label="گالری سه‌بعدی عملیات عمرانی">
+        <div class="iw-track" id="iw-track">
+          <article class="iw-card" data-title="اجرای سازه" data-location="کارگاه عمرانی"><img src="assets/images/hero-construction.webp" srcset="assets/images/hero-construction-mobile.webp 720w, assets/images/hero-construction.webp 1400w" sizes="(max-width: 700px) 74vw, 300px" alt="اجرای سازه در کارگاه" fetchpriority="high"><div><b>اجرای سازه</b><span>دقت در هر جزئیات</span></div></article>
+          <article class="iw-card" data-title="آرماتوربندی" data-location="مقاوم‌سازی اسکلت"><img src="assets/images/rebar.webp" srcset="assets/images/rebar-mobile.webp 720w, assets/images/rebar.webp 1400w" sizes="(max-width: 700px) 74vw, 300px" alt="آرماتوربندی سازه" loading="lazy"><div><b>آرماتوربندی</b><span>اسکلت مطمئن برای آینده</span></div></article>
+          <article class="iw-card" data-title="برش بتن" data-location="عملیات تخصصی"><img src="assets/images/project-cutting.webp" srcset="assets/images/project-cutting-mobile.webp 720w, assets/images/project-cutting.webp 1400w" sizes="(max-width: 700px) 74vw, 300px" alt="برش بتن در کارگاه" loading="lazy"><div><b>برش بتن</b><span>اجرای تمیز و کنترل‌شده</span></div></article>
+          <article class="iw-card" data-title="گودبرداری" data-location="آماده‌سازی پروژه"><img src="assets/images/service-earthworks.webp" alt="گودبرداری پروژه" loading="lazy"><div><b>گودبرداری</b><span>شروع مطمئن هر پروژه</span></div></article>
         </div>
-        <div class="spline-spotlight" aria-hidden="true"></div>
-        <div class="spline-stage-label"><b>LAYERED MOTION</b><span>حرکت موس را امتحان کنید</span></div>
+        <div class="iw-card-info"><span id="iw-card-location">کارگاه عمرانی</span><b id="iw-card-title">اجرای سازه</b><i id="iw-card-index">۰۱ / ۰۴</i></div>
       </div>
+      <button class="welcome-enter iw-enter" id="welcome-enter" type="button"><span>ورود به سایت</span><b>ENTER SITE ↗</b></button>
     </div>
+    <div class="iw-bottom"><span>← بکشید و تصاویر را ببینید</span><div class="iw-dots" id="iw-dots"><button class="active" aria-label="تصویر ۱"></button><button aria-label="تصویر ۲"></button><button aria-label="تصویر ۳"></button><button aria-label="تصویر ۴"></button></div><span>تمام ایران / ALL IRAN</span></div>
   </section>
 
   <header class="site-header" id="top" tabindex="-1">
@@ -117,5 +116,6 @@
   <script src="assets/js/anime.min.js?v=20261211"></script>
   <script src="script.js?v=20261211"></script>
   <script src="poem-animation.js?v=20261211"></script>
+  <script src="interactive-welcome.js?v=1"></script>
 </body>
 </html>
