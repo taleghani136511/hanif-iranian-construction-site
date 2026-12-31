@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:Vazir;src:url('/home/ubuntu/hanif-iranian-construction-site/assets/fonts/vazirmatn-arabic.woff2') format('woff2');font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#101516;font-family:Vazir,Tahoma,sans-serif;color:#f5efe4}
+#root{width:1280px;height:720px;position:relative;overflow:hidden;background:linear-gradient(160deg,#1a2226,#101516 60%)}
+.bg{position:absolute;inset:0;background:url('/home/ubuntu/hanif-iranian-construction-site/assets/images/parallax-skyline.webp') center/cover;opacity:.35}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,21,22,.35),rgba(16,21,22,.88))}
+.wrap{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:56px}
+.brand{font-size:26px;letter-spacing:.5px;color:#e8b25a;margin-bottom:18px}
+.title{font-size:64px;font-weight:800;line-height:1.25}
+.sub{font-size:30px;color:#cfd8d3;margin-top:18px;line-height:1.6}
+.stepnum{font-size:120px;font-weight:900;color:#e8b25a;line-height:1}
+.stepdesc{font-size:34px;color:#e9e2d2;margin-top:20px;line-height:1.7;max-width:900px}
+.track{position:absolute;left:90px;right:90px;bottom:64px;height:8px;background:rgba(255,255,255,.15);border-radius:99px}
+.fill{height:100%;width:0;background:#e8b25a;border-radius:99px}
+.dots{position:absolute;bottom:92px;left:0;right:0;display:flex;justify-content:center;gap:14px}
+.dot{width:16px;height:16px;border-radius:50%;background:rgba(255,255,255,.25)}
+.dot.on{background:#e8b25a}
+.scene{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:56px;opacity:0;visibility:hidden}
+.excavator{position:absolute;left:-40px;bottom:30px;width:640px;opacity:.95}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-width="1280" data-height="720" data-start="0" data-duration="25">
+  <div class="bg"></div><div class="shade"></div>
+  <div class="scene" id="s0" data-start="0" data-duration="4">
+    <div class="brand">حنیف ایرانیان</div>
+    <div class="title">از درخواست تا اجرا</div>
+    <div class="sub">مسیر همکاری در پنج مرحلهٔ روشن</div>
+  </div>
+  <div class="scene" id="s1" data-start="4" data-duration="4.2">
+    <div class="stepnum">۱</div><div class="title">درخواست</div>
+    <div class="stepdesc">اطلاعات پروژه را در فرم مرحله‌ای ثبت کنید؛ نوع سازه، متراژ و شهر کافی است.</div>
+  </div>
+  <div class="scene" id="s2" data-start="8.2" data-duration="4.2">
+    <div class="stepnum">۲</div><div class="title">بازدید از محل</div>
+    <div class="stepdesc">شرایط واقعی زمین، دسترسی ماشین‌آلات و محدودیت‌های کارگاه از نزدیک بررسی می‌شود.</div>
+  </div>
+  <div class="scene" id="s3" data-start="12.4" data-duration="4.2">
+    <div class="stepnum">۳</div><div class="title">بررسی فنی</div>
+    <div class="stepdesc">روش اجرا، الزامات ایمنی و تجهیزات متناسب با سازه و حجم عملیات انتخاب می‌شود.</div>
+  </div>
+  <div class="scene" id="s4" data-start="16.6" data-duration="4.2">
+    <div class="stepnum">۴</div><div class="title">پیشنهاد قیمت</div>
+    <div class="stepdesc">محدودهٔ کار و پیشنهاد قیمت بر اساس اطلاعات واقعی پروژه، شفاف اعلام می‌شود.</div>
+  </div>
+  <div class="scene" id="s5" data-start="20.8" data-duration="4.2">
+    <div class="stepnum">۵</div><div class="title">تجهیز و اجرا</div>
+    <div class="stepdesc">کارگاه تجهیز و عملیات با نظم و کنترل ایمنی آغاز می‌شود.</div>
+  </div>
+  <div class="dots"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+  <div class="track"><div class="fill" id="fill"></div></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+var tl = gsap.timeline({paused:true});
+var scenes = ["s0","s1","s2","s3","s4","s5"];
+var starts = [0,4,8.2,12.4,16.6,20.8];
+scenes.forEach(function(id,i){
+  var t = starts[i];
+  tl.set("#"+id,{opacity:0,visibility:"visible"},t);
+  tl.fromTo("#"+id+" .brand, #"+id+" .title, #"+id+" .sub, #"+id+" .stepnum, #"+id+" .stepdesc",{y:36,opacity:0},{y:0,opacity:1,duration:.7,stagger:.12,ease:"power3.out"},t+.15);
+  tl.to("#"+id,{opacity:1,duration:.01},t);
+  tl.to("#"+id,{opacity:0,duration:.4,ease:"power2.in"},t+3.8);
+});
+tl.to("#fill",{width:"100%",duration:25,ease:"none"},0);
+var dots = document.querySelectorAll(".dot");
+starts.slice(1).forEach(function(t,i){
+  tl.call(function(){ dots.forEach(function(d,j){ d.classList.toggle("on", j<=i); }); },null,t+.1);
+});
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>
