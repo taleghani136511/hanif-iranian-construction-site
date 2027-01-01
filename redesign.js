@@ -194,8 +194,6 @@ if (hasGsap && !reduced && window.ScrollTrigger) {
   });
   gsap.from(".service-card", {opacity:0, y:34, duration:.6, stagger:.09, ease:"power3.out",
     scrollTrigger:{trigger:"#service-list", start:"top 88%", once:true}});
-  gsap.from(".steps-list li", {opacity:0, y:24, duration:.5, stagger:.09, ease:"power3.out",
-    scrollTrigger:{trigger:".steps-list", start:"top 88%", once:true}});
   if (finePointer) {
     document.addEventListener("pointermove", function(e){
       var card = e.target.closest && e.target.closest(".service-card");
