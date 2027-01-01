@@ -5,10 +5,10 @@
   function draw(){
     busy=false;
     var r=hx.getBoundingClientRect(),p=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));
-    city.style.transform='scale('+(1+.1*p)+')';
-    title.style.transform='translateY('+(p*56)+'svh)';
-    bld.style.transform='scale('+(1+.22*p)+')';
-    exc.style.transform='translateX('+(-p*8)+'vw) scale('+(1+.35*p)+')';
+    city.style.transform='scale('+(1+.06*p)+')';
+    title.style.transform='translateY('+(p*(innerWidth<innerHeight*.75?44:22))+'svh)';
+    bld.style.transform='scale('+(1+.2*p)+')';
+    exc.style.transform='translate('+(p*3)+'%,'+(p*3)+'%) scale('+(1+.42*p)+')';
   }
   function req(){if(!busy){busy=true;requestAnimationFrame(draw);}}
   addEventListener('scroll',req,{passive:true});addEventListener('resize',req);draw();
