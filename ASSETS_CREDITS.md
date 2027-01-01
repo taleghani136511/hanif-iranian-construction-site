@@ -17,6 +17,14 @@
 | `about-engineering.webp` | نقشه اجرایی و فرد در حال بررسی | Unsplash — photo ID `1503387762-592deb58ef4e` | https://images.unsplash.com/photo-1503387762-592deb58ef4e | Unsplash License |
 | `service-earthworks.webp` | بیل مکانیکی در حال خاک‌برداری | Unsplash — انتخاب‌شده از نتایج جست‌وجوی Excavation؛ صفحه دقیق عکس در این بسته ثبت نشده است | https://unsplash.com/s/photos/excavation | Unsplash License |
 
+| `parallax-skyline.webp` | خط آسمان شهر در نور طلایی (لایه پس‌زمینه پارالاکس) | تولید هوش مصنوعی اختصاصی برای این سایت | — | دارایی تولیدشده؛ بدون متن/لوگو/آدم |
+| `parallax-building.webp` | ساختمان بتنی نیمه‌تخریب‌شده با برش شفاف (لایه میانی پارالاکس) | تولید هوش مصنوعی اختصاصی برای این سایت | — | دارایی تولیدشده؛ پس‌زمینه شفاف PNG/WebP |
+| `parallax-excavator.webp` | بیل مکانیکی تخریب با فک خردکن، برش شفاف (لایه جلویی پارالاکس) | تولید هوش مصنوعی اختصاصی برای این سایت | — | دارایی تولیدشده؛ پس‌زمینه شفاف PNG/WebP |
+| `assets/process-steps.mp4` | ویدئوی ۲۵ ثانیه‌ای فارسی مراحل کار (درخواست، بازدید، بررسی فنی، پیشنهاد قیمت، تجهیز و اجرا) | ساخته‌شده با HeyGen HyperFrames | https://github.com/heygen-com/hyperframes | ترکیب HTML منبع در پوشه hyperframes-video پروژه موجود است |
+
+| `assets/process-steps.mp4` (نسخه جدید) | ویدئوی ۲۵ ثانیه‌ای فارسی با صدا: عکس واقعی کارگاه در هر صحنه، فونت نمایشی لاله‌زار (Lalezar)، ترکیب رنگ سبز–بنفش و نریشن فارسی مراحل کار | HeyGen HyperFrames + صدای تولیدی فارسی (fa-IR) | https://github.com/heygen-com/hyperframes | سورس ترکیب در `hyperframes-video/` |
+| فونت لاله‌زار (فقط داخل ویدئو) | فونت نمایشی تیترهای ویدئو | Google Fonts — Lalezar | https://github.com/google/fonts/tree/main/ofl/lalezar | SIL OFL 1.1 |
+
 مجوزها:
 - Unsplash License: https://unsplash.com/license
 - Pexels License: https://www.pexels.com/license/
