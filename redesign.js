@@ -360,7 +360,7 @@ document.getElementById("contact-form-el").addEventListener("submit", function(e
   var f = e.target;
   var text = "پیام از سایت حنیف عمران ایرانیان\nنام: " + f.cname.value.trim() + "\nراه ارتباطی: " + f.cway.value.trim() +
     (f.csubject.value.trim() ? "\nموضوع: " + f.csubject.value.trim() : "") + "\nپیام: " + f.cmessage.value.trim();
-  document.getElementById("contact-status").textContent = "واتساپ باز می‌شود؛ ارسال نهایی را آنجا بزنید.";
+  document.getElementById("contact-status").textContent = "واتساپ با متن آماده باز می‌شود؛ پیام را بررسی و برای ارسال نهایی، دکمهٔ ارسال را در واتساپ بزنید.";
   window.open("https://wa.me/989120929324?text=" + encodeURIComponent(text), "_blank", "noopener");
 });
 
