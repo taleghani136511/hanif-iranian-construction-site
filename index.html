@@ -18,6 +18,8 @@
 <link rel="stylesheet" href="redesign.css?v=2">
 <link rel="stylesheet" href="despe-redesign.css?v=1">
 <link rel="stylesheet" href="hero.css?v=9">
+<link rel="stylesheet" href="assets/js/vendor/photoswipe/photoswipe.css?v=5.4.4">
+<link rel="stylesheet" href="gallery-projects.css?v=1">
 <link rel="stylesheet" href="process.css?v=1">
 <noscript><style>.reveal,.story-img{opacity:1!important}</style></noscript>
 </head>
@@ -33,6 +35,7 @@
     <a href="#beforeafter">قبل و بعد</a>
     <a href="#process">مراحل کار</a>
     <a href="#about">درباره ما</a>
+    <a href="#featured-projects">پروژه‌های شاخص</a>
     <a href="#gallery">آلبوم عکس‌ها</a>
     <a href="#pricing">قیمت‌دهی</a>
     <a href="#contact-form">تماس</a>
@@ -217,12 +220,71 @@
     </div>
   </section>
 
+  <!-- پروژه‌های شاخص: فقط جای‌خالی تا دریافت عکس و توضیح تأییدشده مشتری -->
+  <section class="section section-alt" id="featured-projects" aria-labelledby="featured-projects-title">
+    <div class="section-head reveal">
+      <p class="eyebrow">جایگاه پروژه‌های تأییدشده</p>
+      <h2 id="featured-projects-title">پروژه‌های شاخص</h2>
+      <p>این اسلایدر تا زمان دریافت عکس واقعی و توضیح تأییدشدهٔ مشتری، فقط جای‌خالی دارد؛ نام پروژه، نشانی، آمار یا نتیجهٔ تأییدنشده نمایش داده نمی‌شود.</p>
+    </div>
+    <div class="featured-project-carousel reveal">
+      <div class="featured-project-viewport" id="featured-project-viewport" tabindex="0" role="region" aria-roledescription="اسلایدر" aria-label="جای‌خالی پروژه‌های شاخص؛ برای جابه‌جایی از دکمه‌ها یا کلیدهای جهت‌نما استفاده کنید">
+        <div class="featured-project-track" id="featured-project-track">
+          <article class="featured-project-slide" aria-roledescription="اسلاید" aria-label="جای خالی ۱ از ۳">
+            <div class="featured-photo-slot" role="img" aria-label="محل درج عکس واقعی پروژه پس از دریافت و تأیید مشتری">
+              <span class="featured-photo-plus" aria-hidden="true">+</span>
+              <strong>جای عکس واقعی پروژه</strong>
+              <small>تصویر با اجازهٔ مشتری، پس از دریافت و تأیید قرار می‌گیرد.</small>
+            </div>
+            <div class="featured-project-copy">
+              <p class="eyebrow">محتوای واقعی پس از تأیید</p>
+              <h3>جای عنوان و توضیح پروژه</h3>
+              <p>شرح واقعی پروژه از زبان مشتری، پس از دریافت و تأیید در این قسمت درج می‌شود.</p>
+              <p class="project-content-note">هیچ نام کارفرما، شهر، نشانی، آمار یا نتیجه‌ای از پیش ساخته نشده است.</p>
+            </div>
+          </article>
+          <article class="featured-project-slide" aria-roledescription="اسلاید" aria-label="جای خالی ۲ از ۳">
+            <div class="featured-photo-slot" role="img" aria-label="محل درج عکس واقعی پروژه پس از دریافت و تأیید مشتری">
+              <span class="featured-photo-plus" aria-hidden="true">+</span>
+              <strong>جای عکس واقعی پروژه</strong>
+              <small>تصویر با اجازهٔ مشتری، پس از دریافت و تأیید قرار می‌گیرد.</small>
+            </div>
+            <div class="featured-project-copy">
+              <p class="eyebrow">محتوای واقعی پس از تأیید</p>
+              <h3>جای عنوان و توضیح پروژه</h3>
+              <p>شرح واقعی پروژه از زبان مشتری، پس از دریافت و تأیید در این قسمت درج می‌شود.</p>
+              <p class="project-content-note">هیچ نام کارفرما، شهر، نشانی، آمار یا نتیجه‌ای از پیش ساخته نشده است.</p>
+            </div>
+          </article>
+          <article class="featured-project-slide" aria-roledescription="اسلاید" aria-label="جای خالی ۳ از ۳">
+            <div class="featured-photo-slot" role="img" aria-label="محل درج عکس واقعی پروژه پس از دریافت و تأیید مشتری">
+              <span class="featured-photo-plus" aria-hidden="true">+</span>
+              <strong>جای عکس واقعی پروژه</strong>
+              <small>تصویر با اجازهٔ مشتری، پس از دریافت و تأیید قرار می‌گیرد.</small>
+            </div>
+            <div class="featured-project-copy">
+              <p class="eyebrow">محتوای واقعی پس از تأیید</p>
+              <h3>جای عنوان و توضیح پروژه</h3>
+              <p>شرح واقعی پروژه از زبان مشتری، پس از دریافت و تأیید در این قسمت درج می‌شود.</p>
+              <p class="project-content-note">هیچ نام کارفرما، شهر، نشانی، آمار یا نتیجه‌ای از پیش ساخته نشده است.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="featured-project-controls" aria-label="کنترل‌های اسلایدر پروژه‌ها">
+        <button type="button" id="featured-project-prev" aria-label="نمایش جای خالی قبلی">→ قبلی</button>
+        <span class="featured-project-status" id="featured-project-status" aria-live="polite" aria-atomic="true">جای خالی ۱ از ۳</span>
+        <button type="button" id="featured-project-next" aria-label="نمایش جای خالی بعدی">بعدی ←</button>
+      </div>
+    </div>
+  </section>
+
   <!-- آلبوم عکس‌ها: عکس شاخص، دسته‌بندی و نمایش بزرگ -->
   <section class="section" id="gallery" aria-labelledby="gallery-title">
     <div class="section-head reveal">
       <p class="eyebrow">آلبوم پروژه‌ها</p>
       <h2 id="gallery-title">آلبوم عکس‌ها</h2>
-      <p>از ساختمان قدیمی تا اسکلت تازه؛ مراحل کار را در عکس‌ها ببینید. روی هر عکس بزنید تا بزرگ نمایش داده شود. عکس‌های واقعی پروژه‌ها پس از ارسال در همین آلبوم قرار می‌گیرند.</p>
+      <p>تصاویر فعلی نمونهٔ چیدمان‌اند. روی هر عکس بزنید تا با PhotoSwipe بزرگ‌نمایی شود و بتوانید عکس‌های آلبوم را ورق بزنید؛ عکس‌های واقعی پروژه‌ها پس از دریافت و تأیید جایگزین می‌شوند.</p>
     </div>
 
     <div class="album-filters reveal" role="group" aria-label="دسته‌بندی عکس‌های آلبوم">
@@ -420,21 +482,12 @@
   </div>
 </dialog>
 
-<!-- نمایش بزرگ عکس آلبوم -->
-<dialog id="album-view" aria-labelledby="album-view-title">
-  <button class="svc-close" id="album-view-close" type="button" aria-label="بستن نمایش بزرگ عکس">×</button>
-  <figure class="album-view-media"><img id="album-view-img" src="" alt=""></figure>
-  <div class="album-view-body">
-    <h3 id="album-view-title"></h3>
-    <p id="album-view-desc"></p>
-    <span class="album-badge">نمونه</span>
-  </div>
-</dialog>
-
 <script src="assets/js/vendor/gsap.min.js"></script>
 <script src="assets/js/vendor/ScrollTrigger.min.js"></script>
 <script src="assets/js/vendor/Flip.min.js"></script>
 <script src="redesign.js?v=5"></script>
+<script src="assets/js/featured-projects.js?v=1" defer></script>
+<script type="module" src="assets/js/album-photoswipe.js?v=1"></script>
 <script src="hero.js?v=11" defer></script>
 <script src="process.js?v=1" defer></script>
 </body>
