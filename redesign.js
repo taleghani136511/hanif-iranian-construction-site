@@ -362,4 +362,45 @@ document.getElementById("contact-form-el").addEventListener("submit", function(e
   document.getElementById("contact-status").textContent = "پیام شما آماده شد؛ برای ارسال، آن را کپی کنید. (نسخه نمایشی تا تأیید شماره شرکت)";
   if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).catch(function(){});
 });
+
+/* ---------- آلبوم عکس‌ها: فیلتر دسته‌ها و نمایش بزرگ ---------- */
+(function(){
+  var filters = Array.prototype.slice.call(document.querySelectorAll(".album-filter"));
+  var items = Array.prototype.slice.call(document.querySelectorAll(".photo-album figure"));
+  var emptyMsg = document.getElementById("album-empty");
+  filters.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var cat = btn.getAttribute("data-filter");
+      filters.forEach(function(b){ b.classList.toggle("is-active", b === btn); b.setAttribute("aria-pressed", b === btn ? "true" : "false"); });
+      var visible = 0;
+      items.forEach(function(fig){
+        var show = cat === "all" || fig.getAttribute("data-category") === cat;
+        fig.classList.toggle("is-hidden", !show);
+        if (show) visible++;
+      });
+      if (emptyMsg) emptyMsg.hidden = visible !== 0;
+    });
+  });
+  var view = document.getElementById("album-view");
+  if (!view) return;
+  var viewImg = document.getElementById("album-view-img");
+  var viewTitle = document.getElementById("album-view-title");
+  var viewDesc = document.getElementById("album-view-desc");
+  var lastOpen = null;
+  document.querySelectorAll(".album-open").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var img = btn.querySelector("img");
+      if (!img) return;
+      lastOpen = btn;
+      viewImg.src = img.currentSrc || img.src;
+      viewImg.alt = img.alt;
+      viewTitle.textContent = btn.getAttribute("data-title") || "";
+      viewDesc.textContent = btn.getAttribute("data-desc") || "";
+      if (typeof view.showModal === "function") view.showModal(); else view.setAttribute("open", "");
+    });
+  });
+  document.getElementById("album-view-close").addEventListener("click", function(){ view.close(); });
+  view.addEventListener("click", function(e){ if (e.target === view) view.close(); });
+  view.addEventListener("close", function(){ if (lastOpen) lastOpen.focus(); });
+})();
 })();
