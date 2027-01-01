@@ -6,9 +6,9 @@
     busy=false;
     var r=hx.getBoundingClientRect(),p=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));
     city.style.transform='scale('+(1+.1*p)+')';
-    title.style.transform='translateY('+(p*48)+'svh)';
+    title.style.transform='translateY('+(p*56)+'svh)';
     bld.style.transform='scale('+(1+.22*p)+')';
-    exc.style.transform='translateX('+(-p*6)+'vw) scale('+(1+.35*p)+')';
+    exc.style.transform='translateX('+(-p*8)+'vw) scale('+(1+.35*p)+')';
   }
   function req(){if(!busy){busy=true;requestAnimationFrame(draw);}}
   addEventListener('scroll',req,{passive:true});addEventListener('resize',req);draw();

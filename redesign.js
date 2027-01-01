@@ -317,7 +317,7 @@ nextBtn.addEventListener("click", function(){
 prevBtn.addEventListener("click", function(){ goToStep(step-1); });
 
 function buildSummaryText(){
-  var lines = ["درخواست قیمت پروژه — حنیف ایرانیان",
+  var lines = ["درخواست قیمت پروژه — حنیف عمران ایرانیان",
     "نوع سازه: " + (getVal("structure")||"-"),
     "متراژ تقریبی: " + (areaVal()||"-"),
     "نوع عملیات: " + (getVal("operation")||"-"),
@@ -357,7 +357,7 @@ goToStep(1);
 document.getElementById("contact-form-el").addEventListener("submit", function(e){
   e.preventDefault();
   var f = e.target;
-  var text = "پیام از سایت حنیف ایرانیان\nنام: " + f.cname.value.trim() + "\nراه ارتباطی: " + f.cway.value.trim() +
+  var text = "پیام از سایت حنیف عمران ایرانیان\nنام: " + f.cname.value.trim() + "\nراه ارتباطی: " + f.cway.value.trim() +
     (f.csubject.value.trim() ? "\nموضوع: " + f.csubject.value.trim() : "") + "\nپیام: " + f.cmessage.value.trim();
   document.getElementById("contact-status").textContent = "پیام شما آماده شد؛ آن را کپی کنید و از مسیر ارتباطی موردنظرتان بفرستید.";
   if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).catch(function(){});

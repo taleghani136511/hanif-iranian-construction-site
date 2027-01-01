@@ -182,7 +182,7 @@ dialog#svc::backdrop{background:rgba(8,6,12,.78);backdrop-filter:blur(4px)}
 /* تماس و FAQ */
 .contact-asym{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start}
 
-/* پنل حنیف ایرانیان: معرفی حرفه‌ای مجموعه */
+/* پنل حنیف عمران ایرانیان: معرفی حرفه‌ای مجموعه */
 .eyebrow{display:inline-block;color:var(--gold);font-weight:900;font-size:14px;letter-spacing:.02em;border:1.5px solid var(--gold);border-radius:99px;padding:5px 18px;margin-bottom:16px}
 .hanif-panel{background:linear-gradient(160deg,var(--card),#17121f);border:1px solid var(--line);border-radius:28px;padding:clamp(18px,3vw,36px);overflow:hidden}
 .hanif-hero{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line)}
