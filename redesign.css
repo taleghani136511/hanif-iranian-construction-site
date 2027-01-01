@@ -181,6 +181,20 @@ dialog#svc::backdrop{background:rgba(8,6,12,.78);backdrop-filter:blur(4px)}
 
 /* تماس و FAQ */
 .contact-asym{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start}
+
+/* درباره ما و آلبوم نمونه‌کار */
+.about-asym{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:start}
+.about-text h3{font-size:clamp(22px,3vw,28px);margin:26px 0 10px}
+.about-text h3:first-child{margin-top:0}
+.about-text p{color:var(--muted);font-size:17px;margin-bottom:18px}
+.about-text .btn{margin-top:6px}
+.album{display:grid;gap:18px}
+.album figure{position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line)}
+.album figure:nth-child(2){margin-inline-start:34px}
+.album img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.album figcaption{position:absolute;inset-inline:0;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px;background:linear-gradient(180deg,transparent,rgba(10,8,16,.88));font-weight:800}
+.album figcaption span{font-size:12px;color:#0d0a12;background:var(--gold);border-radius:99px;padding:3px 12px;flex:none}
+.album-note{color:var(--muted);font-size:14px}
 .simple-form{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:clamp(22px,4vw,36px)}
 .form-status{color:var(--green);margin-top:12px;font-size:15px;min-height:24px}
 .faq-list{display:grid;gap:12px;max-width:820px}
@@ -198,7 +212,8 @@ dialog#svc::backdrop{background:rgba(8,6,12,.78);backdrop-filter:blur(4px)}
 
 /* موبایل ۳۹۰ اولویت اول */
 @media (max-width:900px){
-  .process-asym,.contact-asym{grid-template-columns:1fr}
+  .process-asym,.contact-asym,.about-asym{grid-template-columns:1fr}
+  .album figure:nth-child(2){margin-inline-start:0}
   .process-video{position:static}
   .main-nav{display:none;position:absolute;top:68px;inset-inline:0;background:var(--bg2);flex-direction:column;padding:14px 24px;border-bottom:1px solid var(--line);gap:2px}
   .main-nav.open{display:flex}
