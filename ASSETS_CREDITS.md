@@ -25,6 +25,8 @@
 | `assets/process-steps.mp4` (نسخه جدید) | ویدئوی ۲۵ ثانیه‌ای فارسی با صدا: عکس واقعی کارگاه در هر صحنه، فونت نمایشی لاله‌زار (Lalezar)، ترکیب رنگ سبز–بنفش و نریشن فارسی مراحل کار | HeyGen HyperFrames + صدای تولیدی فارسی (fa-IR) | https://github.com/heygen-com/hyperframes | سورس ترکیب در `hyperframes-video/` |
 | فونت لاله‌زار (فقط داخل ویدئو) | فونت نمایشی تیترهای ویدئو | Google Fonts — Lalezar | https://github.com/google/fonts/tree/main/ofl/lalezar | SIL OFL 1.1 |
 
+| `story-1-old-building.webp` تا `story-4-steel-frame.webp` (+ نسخه mobile) | چهار صحنه داستان اسکرولی با دوربین ثابت: ساختمان قدیمی، تخریب نیمه‌کاره، گودبرداری نیلینگ، اسکلت فلزی جدید | تولید هوش مصنوعی اختصاصی برای این سایت (به درخواست مالک، ۲۰۲۷-۰۱-۰۱) | — | دارایی تولیدشده؛ بدون متن/لوگو |
+
 مجوزها:
 - Unsplash License: https://unsplash.com/license
 - Pexels License: https://www.pexels.com/license/

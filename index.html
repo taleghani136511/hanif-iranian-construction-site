@@ -3,32 +3,33 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#171310">
-<meta name="description" content="حنیف ایرانیان؛ گودبرداری، تحکیم خاک، مقاوم‌سازی اسکلت، اجرای اسکلت و برش بتن. درخواست بازدید و قیمت‌دهی مرحله‌ای بدون نیاز به تماس اولیه.">
+<meta name="theme-color" content="#120f16">
+<meta name="description" content="حنیف ایرانیان؛ تخریب کنترل‌شده، گودبرداری، تحکیم خاک، مقاوم‌سازی اسکلت، اجرای اسکلت و برش بتن. از ساختمان قدیمی تا اسکلت جدید، در یک داستان اسکرولی.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="حنیف ایرانیان | عملیات عمرانی و تخریب کنترل‌شده">
-<meta property="og:description" content="از درخواست و بازدید محل تا بررسی فنی، پیشنهاد قیمت و اجرا؛ مسیر همکاری در پنج مرحله روشن.">
+<meta property="og:title" content="حنیف ایرانیان | از ساختمان قدیمی تا سازه جدید">
+<meta property="og:description" content="تخریب، گودبرداری، تحکیم خاک و اجرای اسکلت؛ هر مرحله را با لمس ببینید و درخواست قیمت ثبت کنید.">
 <meta property="og:locale" content="fa_IR">
-<meta property="og:image" content="https://taleghani136511.github.io/hanif-iranian-construction-site/assets/images/parallax-skyline.webp">
+<meta property="og:image" content="https://taleghani136511.github.io/hanif-iranian-construction-site/assets/images/story-1-old-building.webp">
 <meta name="twitter:card" content="summary_large_image">
-<title>حنیف ایرانیان | گودبرداری، مقاوم‌سازی، اسکلت و برش بتن</title>
+<title>حنیف ایرانیان | تخریب، گودبرداری، تحکیم خاک و اجرای اسکلت</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="redesign.css?v=1">
-<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+<link rel="preload" href="assets/images/story-1-old-building-mobile.webp" as="image" media="(max-width:700px)">
+<link rel="stylesheet" href="redesign.css?v=2">
+<noscript><style>.reveal,.story-img{opacity:1!important}</style></noscript>
 </head>
 <body>
 <header class="site-header" id="top">
   <a class="brand" href="#top" aria-label="حنیف ایرانیان، صفحه اصلی">
     <span class="brand-mark" aria-hidden="true">ح</span>
-    <span class="brand-text"><strong>حنیف ایرانیان</strong><small>عملیات عمرانی و تخریب کنترل‌شده</small></span>
+    <span class="brand-text"><strong>حنیف ایرانیان</strong><small>تخریب تا اجرای سازه</small></span>
   </a>
   <nav class="main-nav" id="main-nav" aria-label="منوی اصلی">
     <a href="#services">خدمات</a>
-    <a href="#visit">بازدید از محل</a>
+    <a href="#building">ساختمان تعاملی</a>
+    <a href="#beforeafter">قبل و بعد</a>
     <a href="#process">مراحل کار</a>
     <a href="#pricing">قیمت‌دهی</a>
-    <a href="#portfolio">نمونه‌کارها</a>
     <a href="#contact-form">تماس</a>
   </nav>
   <div class="header-actions">
@@ -38,80 +39,91 @@
 </header>
 
 <main>
-  <!-- ۱) هیرو: پارالاکس واقعی سه‌لایه (آسمان، ساختمان، بیل مکانیکی) -->
-  <section class="hero" id="hero" aria-labelledby="hero-title">
-    <div class="hero-stage" id="hero-stage">
-      <img class="px-layer px-sky" data-px="18" src="assets/images/parallax-skyline.webp" alt="" aria-hidden="true">
-      <img class="px-layer px-building" data-px="45" src="assets/images/parallax-building.webp" alt="" aria-hidden="true">
-      <img class="px-layer px-excavator" data-px="80" src="assets/images/parallax-excavator.webp" alt="" aria-hidden="true">
-      <div class="hero-shade" aria-hidden="true"></div>
-      <div class="hero-content">
-        <h1 id="hero-title">تخریب، گودبرداری و اجرای سازه<br><span>از بازدید محل تا تحویل کار</span></h1>
-        <p>نوع سازه و متراژ پروژه را در فرم قیمت‌دهی ثبت کنید. پس از بازدید و بررسی فنی، محدوده کار و پیشنهاد قیمت به‌صورت شفاف اعلام می‌شود.</p>
-        <div class="hero-ctas">
-          <a class="btn btn-primary" href="#pricing">ثبت درخواست قیمت</a>
-          <a class="btn btn-ghost" href="#visit">بازدید از محل یعنی چه؟</a>
-        </div>
-        <ul class="hero-points">
-          <li>پاسخ بر اساس اطلاعات واقعی پروژه شما</li>
-          <li>بدون قیمت‌های کلی و بدون تعهد قبل از بازدید</li>
-        </ul>
+  <!-- تیتر اول: تایپوگرافی درشت -->
+  <section class="intro" aria-labelledby="intro-title">
+    <h1 id="intro-title">ساختمان قدیمی،<br><span>داستانِ سازه‌ای تازه</span></h1>
+    <p>اسکرول کنید؛ یک ساختمان در خیابان تهران از تخریب و گودبرداری تا اسکلت جدید پیش می‌رود. هر مرحله، یک خدمت مشخص از حنیف ایرانیان است.</p>
+    <a class="scroll-hint" href="#story" aria-label="شروع داستان اسکرولی">↓ داستان را ببینید</a>
+  </section>
+
+  <!-- داستان اسکرولی چهارصحنه‌ای (جایگزین پارالاکس سه‌لایه) -->
+  <section class="story" id="story" aria-label="داستان تصویری چهار مرحله ساختمان">
+    <div class="pin" id="story-pin">
+      <img class="story-img" src="assets/images/story-1-old-building.webp" srcset="assets/images/story-1-old-building-mobile.webp 800w, assets/images/story-1-old-building.webp 1600w" sizes="100vw" alt="ساختمان قدیمی چهارطبقه در خیابان تهران پیش از شروع کار" fetchpriority="high">
+      <img class="story-img" src="assets/images/story-2-demolition.webp" srcset="assets/images/story-2-demolition-mobile.webp 800w, assets/images/story-2-demolition.webp 1600w" sizes="100vw" alt="تخریب نیمه‌کاره ساختمان با بیل مکانیکی بلند، غبار و میلگرد نمایان" loading="lazy">
+      <img class="story-img" src="assets/images/story-3-excavation.webp" srcset="assets/images/story-3-excavation-mobile.webp 800w, assets/images/story-3-excavation.webp 1600w" sizes="100vw" alt="گودبرداری عمیق با دیوارهای نیلینگ و شاتکریت و بیل مکانیکی داخل گود" loading="lazy">
+      <img class="story-img" src="assets/images/story-4-steel-frame.webp" srcset="assets/images/story-4-steel-frame-mobile.webp 800w, assets/images/story-4-steel-frame.webp 1600w" sizes="100vw" alt="اسکلت فلزی جدید در حال بالا آمدن از گود با تاورکرین و کارگران دارای تجهیزات ایمنی" loading="lazy">
+      <div class="story-shade" aria-hidden="true"></div>
+      <div class="story-captions" aria-live="polite">
+        <div class="story-cap is-active"><span class="story-no">۱</span><div><h2>ساختمان قدیمی</h2><p>آغاز هر پروژه، شناخت دقیق وضع موجود است.</p></div></div>
+        <div class="story-cap"><span class="story-no">۲</span><div><h2>تخریب کنترل‌شده</h2><p>با بیل مکانیکی بلند، مرحله‌به‌مرحله و ایمن.</p></div></div>
+        <div class="story-cap"><span class="story-no">۳</span><div><h2>گودبرداری و تحکیم خاک</h2><p>گود عمیق با دیوارهای نیلینگ و شاتکریت.</p></div></div>
+        <div class="story-cap"><span class="story-no">۴</span><div><h2>سازه‌ای تازه</h2><p>اسکلت فلزی جدید از دل گود بالا می‌آید.</p></div></div>
       </div>
+      <div class="story-progress" aria-hidden="true"><span id="story-bar"></span></div>
+      <ol class="story-dots" id="story-dots" aria-label="مراحل داستان">
+        <li><button type="button" data-goto="0" aria-label="مرحله یک: ساختمان قدیمی"></button></li>
+        <li><button type="button" data-goto="1" aria-label="مرحله دو: تخریب کنترل‌شده"></button></li>
+        <li><button type="button" data-goto="2" aria-label="مرحله سه: گودبرداری و تحکیم خاک"></button></li>
+        <li><button type="button" data-goto="3" aria-label="مرحله چهار: سازه‌ای تازه"></button></li>
+      </ol>
     </div>
   </section>
 
-  <!-- ۲) خدمات -->
+  <!-- خدمات: لمس هر خدمت، پنجره جزئیات با morph -->
   <section class="section" id="services" aria-labelledby="services-title">
     <div class="section-head reveal">
-      <h2 id="services-title">خدمات</h2>
-      <p>خدمت موردنظرتان را انتخاب کنید؛ توضیح و تصویر آن نمایش داده می‌شود و می‌توانید همان خدمت را در فرم قیمت‌دهی انتخاب کنید.</p>
+      <h2 id="services-title">خدمات را لمس کنید</h2>
+      <p>روی هر خدمت بزنید؛ عکس، توضیح، مراحل انجام و دکمه درخواست آن نمایش داده می‌شود.</p>
     </div>
-    <div class="service-layout">
-      <div class="service-cards reveal" role="listbox" aria-label="فهرست خدمات" id="service-cards"></div>
-      <article class="service-detail reveal" id="service-detail" aria-live="polite">
-        <div class="service-detail-img" id="service-detail-img-wrap">
-          <img id="service-detail-img" src="assets/images/service-earthworks.webp" alt="بیل مکانیکی در کارگاه خاک‌برداری">
-        </div>
-        <div class="service-detail-body">
-          <h3 id="service-detail-title">گودبرداری</h3>
-          <p id="service-detail-desc">برنامه‌ریزی و اجرای گودبرداری با توجه به شرایط زمین، دسترسی کارگاه، عمق عملیات و الزامات ایمنی پروژه.</p>
-          <button class="btn btn-primary" type="button" id="service-to-form">انتخاب این خدمت در فرم قیمت‌دهی</button>
-        </div>
-      </article>
-    </div>
+    <div class="service-asym" id="service-list"></div>
   </section>
 
-  <!-- ۳) بازدید از محل -->
-  <section class="section section-alt" id="visit" aria-labelledby="visit-title">
-    <div class="visit-grid">
-      <div class="reveal">
-        <h2 id="visit-title">بازدید از محل، قبل از هر قیمتی</h2>
-        <p>قیمت دقیق بدون دیدن محل ممکن نیست. در بازدید، این موارد بررسی می‌شود تا پیشنهاد قیمت بر اساس واقعیت پروژه باشد، نه حدس:</p>
-        <ul class="check-list">
-          <li><strong>شرایط سازه و زمین:</strong> نوع سازه، وضعیت فعلی و ابعاد واقعی کار</li>
-          <li><strong>دسترسی ماشین‌آلات:</strong> مسیر ورود تجهیزات و فضای کافی برای کار</li>
-          <li><strong>محدودیت‌های محل:</strong> همسایه‌ها، تردد، تأسیسات و شرایط اطراف</li>
-          <li><strong>حجم عملیات:</strong> مقدار خاک، بتن یا سازه‌ای که باید جابه‌جا یا تخریب شود</li>
-        </ul>
-        <a class="btn btn-ghost-dark" href="#pricing">درخواست بازدید از محل</a>
+  <!-- ساختمان تعاملی با نقاط لمسی خدمات -->
+  <section class="section section-alt" id="building" aria-labelledby="building-title">
+    <div class="section-head reveal">
+      <h2 id="building-title">ساختمان را لمس کنید</h2>
+      <p>روی نقاط روی ساختمان بزنید؛ خدمت مرتبط با همان بخش ساختمان نمایش داده می‌شود.</p>
+    </div>
+    <div class="building-wrap reveal">
+      <img src="assets/images/story-1-old-building.webp" srcset="assets/images/story-1-old-building-mobile.webp 800w, assets/images/story-1-old-building.webp 1600w" sizes="(max-width:700px) 100vw, 1100px" alt="نمای ساختمان قدیمی با نقاط لمسی خدمات" loading="lazy">
+      <button type="button" class="hotspot" style="--x:32%;--y:22%" data-service="5" aria-label="برش بتن و عملیات تخصصی"><span>برش بتن</span></button>
+      <button type="button" class="hotspot" style="--x:62%;--y:30%" data-service="3" aria-label="مقاوم‌سازی اسکلت"><span>مقاوم‌سازی اسکلت</span></button>
+      <button type="button" class="hotspot" style="--x:50%;--y:58%" data-service="2" aria-label="تحکیم خاک"><span>تحکیم خاک</span></button>
+      <button type="button" class="hotspot" style="--x:38%;--y:80%" data-service="1" aria-label="گودبرداری"><span>گودبرداری</span></button>
+      <button type="button" class="hotspot" style="--x:68%;--y:72%" data-service="4" aria-label="اجرای اسکلت فلزی و بتنی"><span>اجرای اسکلت</span></button>
+    </div>
+    <p class="building-note">تصویر، نمونه چیدمان داستان سایت است؛ نقاط لمسی، محل تقریبی هر خدمت روی یک ساختمان را نشان می‌دهند.</p>
+  </section>
+
+  <!-- اسلایدر قبل/بعد -->
+  <section class="section" id="beforeafter" aria-labelledby="ba-title">
+    <div class="section-head reveal">
+      <h2 id="ba-title">قبل و بعد</h2>
+      <p>دکمه را بکشید؛ ساختمان قدیمی و سازه تازه را در یک نما مقایسه کنید.</p>
+    </div>
+    <div class="ba-wrap reveal" id="ba-wrap">
+      <img class="ba-after" src="assets/images/story-4-steel-frame.webp" srcset="assets/images/story-4-steel-frame-mobile.webp 800w, assets/images/story-4-steel-frame.webp 1600w" sizes="100vw" alt="بعد: اسکلت فلزی جدید در حال ساخت" loading="lazy">
+      <div class="ba-before" id="ba-before">
+        <img src="assets/images/story-1-old-building.webp" srcset="assets/images/story-1-old-building-mobile.webp 800w, assets/images/story-1-old-building.webp 1600w" sizes="100vw" alt="قبل: ساختمان قدیمی چهارطبقه" loading="lazy">
       </div>
-      <figure class="visit-img reveal">
-        <img src="assets/images/service-earthworks.webp" alt="بیل مکانیکی در حال آماده‌سازی محل پروژه" loading="lazy">
-        <figcaption>تصویر نمونه از کارگاه؛ عکس‌های واقعی پروژه‌ها پس از اجرا با اجازه کارفرما منتشر می‌شوند.</figcaption>
-      </figure>
+      <span class="ba-tag ba-tag-before">قبل</span>
+      <span class="ba-tag ba-tag-after">بعد</span>
+      <input class="ba-range" id="ba-range" type="range" min="0" max="100" value="50" aria-label="مقایسه قبل و بعد ساختمان">
+      <div class="ba-handle" id="ba-handle" aria-hidden="true"><span></span></div>
     </div>
   </section>
 
-  <!-- ۴) مراحل کار + ویدئوی فارسی -->
-  <section class="section" id="process" aria-labelledby="process-title">
+  <!-- مراحل کار + ویدئو -->
+  <section class="section section-alt" id="process" aria-labelledby="process-title">
     <div class="section-head reveal">
       <h2 id="process-title">مراحل کار</h2>
-      <p>مسیر همکاری از ثبت درخواست تا اجرا، در پنج مرحله مشخص انجام می‌شود.</p>
+      <p>از ثبت درخواست تا اجرا، در پنج مرحله روشن.</p>
     </div>
-    <div class="process-grid">
+    <div class="process-asym">
       <div class="process-video reveal">
-        <video id="process-video" src="assets/process-steps.mp4" poster="assets/images/parallax-skyline.webp" controls playsinline preload="metadata" aria-label="ویدئوی معرفی مراحل همکاری: درخواست، بازدید، بررسی فنی، پیشنهاد قیمت، تجهیز و اجرا"></video>
-        <p class="video-caption">ویدئوی ۲۵ ثانیه‌ای مراحل همکاری حنیف ایرانیان</p>
+        <video id="process-video" src="assets/process-steps.mp4" poster="assets/images/story-1-old-building.webp" controls playsinline preload="metadata" aria-label="ویدئوی فارسی مراحل همکاری: درخواست، بازدید، بررسی فنی، پیشنهاد قیمت، تجهیز و اجرا"></video>
+        <p class="video-caption">ویدئوی ۲۵ ثانیه‌ای مراحل همکاری با صدا</p>
       </div>
       <ol class="steps-list reveal">
         <li><span class="step-no">۱</span><div><h3>درخواست</h3><p>اطلاعات اولیه پروژه را در فرم مرحله‌ای ثبت کنید.</p></div></li>
@@ -123,16 +135,12 @@
     </div>
   </section>
 
-  <!-- ۵) قیمت‌دهی: عوامل مؤثر + فرم مرحله‌ای -->
-  <section class="section section-alt" id="pricing" aria-labelledby="pricing-title">
+  <!-- قیمت‌دهی: فرم مرحله‌ای با خلاصه درخواست -->
+  <section class="section" id="pricing" aria-labelledby="pricing-title">
     <div class="section-head reveal">
       <h2 id="pricing-title">قیمت‌دهی بر اساس پروژه شما</h2>
-      <p>قیمت نهایی به این عوامل بستگی دارد و پس از بازدید و بررسی فنی مشخص می‌شود. عددی را بدون دیدن پروژه اعلام نمی‌کنیم:</p>
+      <p>قیمت نهایی پس از بازدید و بررسی فنی مشخص می‌شود؛ بدون عدد حدسی. عوامل مؤثر: متراژ و حجم عملیات، نوع سازه، استحکام آن، دسترسی ماشین‌آلات، تجهیزات لازم و شهر پروژه.</p>
     </div>
-    <div class="factors reveal">
-      <span>متراژ و حجم عملیات</span><span>نوع سازه و مصالح آن</span><span>استحکام و وضعیت فعلی سازه</span><span>دسترسی ماشین‌آلات به محل</span><span>تجهیزات موردنیاز</span><span>موقعیت و شهر پروژه</span>
-    </div>
-
     <form class="step-form reveal" id="quote-form" aria-label="فرم مرحله‌ای درخواست قیمت" novalidate>
       <div class="step-progress" aria-hidden="true"><span class="step-bar" id="step-bar"></span></div>
       <p class="step-count" id="step-count" role="status">مرحله ۱ از ۶: نوع سازه</p>
@@ -151,7 +159,7 @@
         <legend>متراژ یا حجم تقریبی کار چقدر است؟</legend>
         <label class="field"><span>متراژ (متر مربع) یا حجم تقریبی</span><input type="number" name="area" id="area-input" min="1" inputmode="numeric" placeholder="مثلاً ۳۰۰"></label>
         <div class="chip-row" id="area-chips">
-          <button type="button" class="chip" data-area="کمتر از ۱۰۰">کمتر از ۱۰۰ متر</button>
+          <button type="button" class="chip" data-area="کمتر از ۱۰۰ متر">کمتر از ۱۰۰ متر</button>
           <button type="button" class="chip" data-area="۱۰۰ تا ۵۰۰ متر">۱۰۰ تا ۵۰۰ متر</button>
           <button type="button" class="chip" data-area="۵۰۰ تا ۲۰۰۰ متر">۵۰۰ تا ۲۰۰۰ متر</button>
           <button type="button" class="chip" data-area="بیش از ۲۰۰۰ متر">بیش از ۲۰۰۰ متر</button>
@@ -159,7 +167,7 @@
         <p class="field-hint">اگر دقیق نمی‌دانید، یکی از بازه‌ها را انتخاب کنید؛ مقدار دقیق در بازدید مشخص می‌شود.</p>
       </fieldset>
 
-      <fieldset class="step-pane" data-step="3" data-label="نوع عملیات">
+      <fieldset class="step-pane" data-step="3" data-label="نوع عملیات" hidden>
         <legend>چه عملیاتی لازم است؟</legend>
         <div class="choice-grid" id="operation-choices"></div>
       </fieldset>
@@ -196,7 +204,7 @@
         <button type="submit" class="btn btn-primary" id="step-submit" hidden>آماده‌سازی درخواست</button>
       </div>
       <div class="quote-result" id="quote-result" hidden>
-        <h3>درخواست شما آماده شد</h3>
+        <h3>خلاصه درخواست شما</h3>
         <p id="quote-result-text"></p>
         <div class="result-actions">
           <button type="button" class="btn btn-ghost-dark" id="copy-summary">کپی متن درخواست</button>
@@ -207,22 +215,13 @@
     </form>
   </section>
 
-  <!-- ۶) نمونه‌کارها: فقط تصاویر نمونه با برچسب شفاف، بدون پروژه ساختگی -->
-  <section class="section" id="portfolio" aria-labelledby="portfolio-title">
-    <div class="section-head reveal">
-      <h2 id="portfolio-title">نمونه‌کارها</h2>
-      <p>تصاویر زیر نمونه چیدمان‌اند و پروژه واقعی حنیف ایرانیان محسوب نمی‌شوند. عکس پروژه‌های واقعی پس از اجرا و با اجازه کارفرما در این بخش منتشر خواهد شد.</p>
-    </div>
-    <div class="portfolio-grid reveal" id="portfolio-grid"></div>
-  </section>
-
-  <!-- ۷) فرم تماس پایانی -->
+  <!-- تماس -->
   <section class="section section-alt" id="contact-form" aria-labelledby="contact-title">
-    <div class="contact-grid">
+    <div class="contact-asym">
       <div class="reveal">
-        <h2 id="contact-title">فرم تماس</h2>
-        <p>اگر پرسشی غیر از درخواست قیمت دارید، از این فرم استفاده کنید. برای قیمت پروژه، فرم مرحله‌ای بالا کامل‌تر است.</p>
-        <p class="demo-note">اطلاعات تماس شرکت پس از تأیید مالک در سایت درج می‌شود؛ در حال حاضر فرم، متن پیام را برای کپی آماده می‌کند.</p>
+        <h2 id="contact-title">تماس</h2>
+        <p>برای پرسش‌های عمومی از این فرم استفاده کنید. برای قیمت پروژه، فرم مرحله‌ای بالا کامل‌تر است.</p>
+        <p class="demo-note">اطلاعات تماس شرکت پس از تأیید مالک در سایت درج می‌شود.</p>
       </div>
       <form class="simple-form reveal" id="contact-form-el" aria-label="فرم تماس">
         <label class="field"><span>نام</span><input type="text" name="cname" required autocomplete="name" placeholder="نام شما"></label>
@@ -235,14 +234,12 @@
     </div>
   </section>
 
-  <!-- پرسش‌های متداول -->
   <section class="section" id="faq" aria-labelledby="faq-title">
     <div class="section-head reveal"><h2 id="faq-title">پرسش‌های متداول</h2></div>
     <div class="faq-list reveal">
       <details><summary>قیمت دقیق چگونه مشخص می‌شود؟<span aria-hidden="true">+</span></summary><p>پس از ثبت اطلاعات اولیه و بازدید از محل، نوع سازه، حجم عملیات، دسترسی و تجهیزات لازم مشخص و پیشنهاد قیمت بر اساس همان موارد اعلام می‌شود.</p></details>
       <details><summary>بازدید از محل در چه شهری انجام می‌شود؟<span aria-hidden="true">+</span></summary><p>شهر پروژه را در فرم مرحله‌ای ثبت کنید تا امکان بازدید و زمان هماهنگی آن بررسی و اعلام شود.</p></details>
       <details><summary>برای درخواست قیمت چه چیزی لازم است؟<span aria-hidden="true">+</span></summary><p>نوع سازه، متراژ یا حجم تقریبی، نوع عملیات و شهر پروژه. عکس محل هم اگر داشته باشید، بررسی اولیه دقیق‌تر می‌شود.</p></details>
-      <details><summary>آیا پیش از بازدید مبلغی اعلام می‌شود؟<span aria-hidden="true">+</span></summary><p>خیر. تا زمانی که شرایط واقعی پروژه بررسی نشده، عددی به‌عنوان قیمت نهایی اعلام نمی‌شود.</p></details>
     </div>
   </section>
 </main>
@@ -250,21 +247,28 @@
 <footer class="site-footer">
   <div class="footer-inner">
     <strong>حنیف ایرانیان</strong>
-    <p>گودبرداری، تحکیم خاک، مقاوم‌سازی اسکلت، اجرای اسکلت فلزی و بتنی، برش بتن.</p>
-    <p class="footer-note">تصاویر این صفحه نمونه چیدمان‌اند. اطلاعات تماس و عکس پروژه‌های واقعی پس از تأیید مالک منتشر می‌شوند.</p>
+    <p>تخریب کنترل‌شده، گودبرداری، تحکیم خاک، مقاوم‌سازی اسکلت، اجرای اسکلت فلزی و بتنی، برش بتن.</p>
+    <p class="footer-note">تصاویر داستان و ساختمان تعاملی، نمونه چیدمان‌اند. اطلاعات تماس و عکس پروژه‌های واقعی پس از تأیید مالک منتشر می‌شوند.</p>
     <a href="#top" class="to-top">بازگشت به بالای صفحه</a>
   </div>
 </footer>
 
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="نمایش بزرگ تصویر نمونه" aria-hidden="true">
-  <button class="lightbox-close" id="lightbox-close" type="button" aria-label="بستن">×</button>
-  <img id="lightbox-img" src="" alt="تصویر نمونه بزرگ‌شده">
-  <p id="lightbox-caption"></p>
-</div>
+<!-- پنجره جزئیات خدمت با morph -->
+<dialog id="svc" aria-labelledby="svc-title">
+  <button class="svc-close" id="svc-close" type="button" aria-label="بستن جزئیات خدمت">×</button>
+  <div class="svc-media"><img id="svc-img" src="" alt=""></div>
+  <div class="svc-body">
+    <h3 id="svc-title"></h3>
+    <p id="svc-desc"></p>
+    <h4>مراحل انجام</h4>
+    <ol id="svc-steps"></ol>
+    <button class="btn btn-primary" type="button" id="svc-cta">درخواست این خدمت</button>
+  </div>
+</dialog>
 
 <script src="assets/js/vendor/gsap.min.js"></script>
 <script src="assets/js/vendor/ScrollTrigger.min.js"></script>
 <script src="assets/js/vendor/Flip.min.js"></script>
-<script src="redesign.js?v=1"></script>
+<script src="redesign.js?v=2"></script>
 </body>
 </html>

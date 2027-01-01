@@ -16,109 +16,204 @@ mainNav.addEventListener("click", function(e){
   if (e.target.tagName === "A") { mainNav.classList.remove("open"); menuBtn.setAttribute("aria-expanded","false"); }
 });
 
-/* ---------- داده خدمات (همان خدمات واقعی اعلام‌شده شرکت، بدون ادعای ساختگی) ---------- */
+/* ---------- داده خدمات ---------- */
 var SERVICES = [
-  {title:"گودبرداری", desc:"برنامه‌ریزی و اجرای گودبرداری با توجه به شرایط زمین، دسترسی کارگاه، عمق عملیات و الزامات ایمنی پروژه.", img:"assets/images/service-earthworks.webp", alt:"بیل مکانیکی در کارگاه خاک‌برداری"},
-  {title:"تحکیم خاک", desc:"پایدارسازی و تقویت خاک محل پروژه متناسب با شرایط زمین و روش اجرایی انتخاب‌شده، پیش از ادامه عملیات.", img:"assets/images/about-engineering.webp", alt:"بررسی نقشه‌های اجرایی پروژه"},
-  {title:"مقاوم‌سازی اسکلت", desc:"افزایش ظرفیت و پایداری اسکلت‌های فلزی و بتنی موجود با روش متناسب با وضعیت سازه و هدف پروژه.", img:"assets/images/rebar.webp", alt:"آرماتوربندی اسکلت بتنی"},
-  {title:"اجرای اسکلت فلزی و بتنی", desc:"اجرای اسکلت ساختمان‌های فلزی و بتنی طبق نقشه‌های اجرایی، با کنترل کیفیت در هر مرحله.", img:"assets/images/hero-construction.webp", alt:"کارگاه اجرای سازه بتنی"},
-  {title:"برش بتن و عملیات تخصصی", desc:"برش بتن با سیم‌برش و وال‌ساو و عملیات تخصصی کنترل‌شده در سازه‌های موجود.", img:"assets/images/service-wall-saw.webp", alt:"برش بتن با دستگاه وال‌ساو"}
+  {title:"تخریب کنترل‌شده", short:"تخریب مرحله‌به‌مرحله با ماشین‌آلات بلند و کنترل غبار و ایمنی.",
+   desc:"تخریب سازه‌های موجود با روش و ماشین‌آلات متناسب با نوع سازه، فضای کارگاه و شرایط اطراف؛ از بالا به پایین و با کنترل مسیر ریزش.",
+   img:"assets/images/story-2-demolition.webp", alt:"تخریب نیمه‌کاره ساختمان با بیل مکانیکی بلند",
+   steps:["بررسی سازه و شرایط اطراف در بازدید","انتخاب روش و ماشین‌آلات تخریب","ایمن‌سازی محدوده و کنترل غبار","تخریب مرحله‌به‌مرحله از بالا به پایین","جمع‌آوری و خروج ضایعات و آماده‌سازی زمین"]},
+  {title:"گودبرداری", short:"حفاری و خروج خاک با توجه به عمق، زمین و دسترسی کارگاه.",
+   desc:"برنامه‌ریزی و اجرای گودبرداری با توجه به شرایط زمین، دسترسی ماشین‌آلات، عمق عملیات و الزامات ایمنی پروژه.",
+   img:"assets/images/story-3-excavation.webp", alt:"گودبرداری عمیق با بیل مکانیکی داخل گود",
+   steps:["بررسی زمین و ابعاد دقیق گود","انتخاب ماشین‌آلات بر اساس دسترسی محل","حفاری و خروج خاک به‌صورت مرحله‌ای","کنترل پایداری لبه‌ها در حین کار","تسطیح کف گود و تحویل برای مرحله بعد"]},
+  {title:"تحکیم خاک", short:"پایدارسازی دیواره گود با نیلینگ و شاتکریت متناسب با زمین.",
+   desc:"تقویت و پایدارسازی خاک محل پروژه و دیواره‌های گود، متناسب با شرایط زمین و روش اجرایی انتخاب‌شده در بررسی فنی.",
+   img:"assets/images/service-wall-saw.webp", alt:"اجرای عملیات تخصصی پایدارسازی در کارگاه",
+   steps:["بررسی نوع خاک و شرایط زمین","طرح پایدارسازی متناسب با گود و سازه‌های اطراف","اجرای نیلینگ و شاتکریت دیواره‌ها","کنترل و پایش حین اجرا","تحویل دیواره پایدار برای ادامه عملیات"]},
+  {title:"مقاوم‌سازی اسکلت", short:"افزایش پایداری اسکلت‌های فلزی و بتنی موجود.",
+   desc:"افزایش ظرفیت و پایداری اسکلت‌های فلزی و بتنی موجود با روش متناسب با وضعیت سازه و هدف پروژه.",
+   img:"assets/images/rebar.webp", alt:"آرماتوربندی اسکلت بتنی در حال اجرا",
+   steps:["ارزیابی وضعیت فعلی اسکلت","انتخاب روش مقاوم‌سازی بر اساس سازه","آماده‌سازی و اجرای تقویت","کنترل کیفیت در هر مرحله","تحویل بخش مقاوم‌سازی‌شده"]},
+  {title:"اجرای اسکلت فلزی و بتنی", short:"اجرای اسکلت طبق نقشه، با کنترل کیفیت مرحله‌ای.",
+   desc:"اجرای اسکلت ساختمان‌های فلزی و بتنی طبق نقشه‌های اجرایی، با کنترل کیفیت در هر مرحله از فونداسیون تا سقف.",
+   img:"assets/images/story-4-steel-frame.webp", alt:"اسکلت فلزی جدید در حال بالا آمدن با تاورکرین",
+   steps:["بررسی نقشه‌های اجرایی و شرایط گود","اجرای فونداسیون و آماده‌سازی","نصب و اجرای اسکلت فلزی یا بتنی","کنترل کیفیت و ابعاد در هر طبقه","تحویل اسکلت برای مراحل بعدی ساخت"]},
+  {title:"برش بتن و عملیات تخصصی", short:"برش بتن با سیم‌برش و وال‌ساو، تمیز و کنترل‌شده.",
+   desc:"برش بتن با سیم‌برش و وال‌ساو و عملیات تخصصی کنترل‌شده در سازه‌های موجود، بدون آسیب اضافی به بخش‌های باقی‌مانده.",
+   img:"assets/images/project-cutting.webp", alt:"برش بتن در کارگاه با دستگاه برش",
+   steps:["مشخص‌کردن خط برش و شرایط سازه","انتخاب دستگاه مناسب، سیم‌برش یا وال‌ساو","برش کنترل‌شده با مهار گردوغبار","جداسازی و خروج قطعات بریده‌شده","پاک‌سازی محل برش"]}
 ];
-var cardsWrap = document.getElementById("service-cards");
-var detailTitle = document.getElementById("service-detail-title");
-var detailDesc = document.getElementById("service-detail-desc");
-var detailImg = document.getElementById("service-detail-img");
-var currentService = 0;
+
+/* ---------- کارت‌های خدمات نامتقارن ---------- */
+var listEl = document.getElementById("service-list");
+var dialog = document.getElementById("svc");
+var svcImg = document.getElementById("svc-img");
+var svcTitle = document.getElementById("svc-title");
+var svcDesc = document.getElementById("svc-desc");
+var svcSteps = document.getElementById("svc-steps");
+var currentService = -1;
+var lastCard = null;
 
 SERVICES.forEach(function(s, i){
-  var b = document.createElement("button");
-  b.type = "button"; b.className = "service-card"; b.setAttribute("role","option");
-  b.setAttribute("aria-selected", i===0 ? "true" : "false");
-  b.innerHTML = "<span>"+s.title+"</span><small>انتخاب کنید ←</small>";
-  b.addEventListener("click", function(){ selectService(i, b); });
-  cardsWrap.appendChild(b);
+  var card = document.createElement("button");
+  card.type = "button";
+  card.className = "service-card";
+  card.setAttribute("aria-haspopup", "dialog");
+  card.innerHTML = '<span class="sc-img"><img src="'+s.img+'" alt="'+s.alt+'" loading="lazy"></span><span class="sc-body"><h3>'+s.title+'</h3><p>'+s.short+'</p><span class="sc-open">مشاهده جزئیات و درخواست ←</span></span>';
+  card.addEventListener("click", function(){ openService(i, card); });
+  listEl.appendChild(card);
 });
 
-function selectService(i, btn){
-  if (i === currentService) return;
-  var prevBtn = cardsWrap.children[currentService];
-  prevBtn.setAttribute("aria-selected","false");
-  btn.setAttribute("aria-selected","true");
-  currentService = i;
+function fillDialog(i){
   var s = SERVICES[i];
-  var apply = function(){
-    detailTitle.textContent = s.title;
-    detailDesc.textContent = s.desc;
-    detailImg.src = s.img; detailImg.alt = s.alt;
-    var op = document.querySelector('input[name="operation"][value="'+s.title+'"]');
-    if (op) op.checked = true;
-  };
-  if (hasGsap && !reduced && window.Flip) {
-    var state = Flip.getState(".service-detail");
-    apply();
-    Flip.from(state, {duration:.6, ease:"power3.inOut", absolute:true,
-      onEnter:function(el){ return gsap.from(el,{opacity:0,y:24,duration:.45,stagger:.05}); }});
-  } else {
-    apply();
-  }
+  currentService = i;
+  svcImg.src = s.img; svcImg.alt = s.alt;
+  svcTitle.textContent = s.title;
+  svcDesc.textContent = s.desc;
+  svcSteps.innerHTML = "";
+  s.steps.forEach(function(st){
+    var li = document.createElement("li"); li.textContent = st; svcSteps.appendChild(li);
+  });
+  var op = document.querySelector('input[name="operation"][value="'+s.title+'"]');
+  if (op) op.checked = true;
 }
-document.getElementById("service-to-form").addEventListener("click", function(){
+function openService(i, card){
+  lastCard = card;
+  var open = function(){ fillDialog(i); if (typeof dialog.showModal === "function") dialog.showModal(); else dialog.setAttribute("open",""); };
+  /* morph: ابتدا View Transition مرورگر (کد پایه کاربر)، در غیر این صورت Flip از GSAP */
+  if (!reduced && document.startViewTransition) {
+    card.style.viewTransitionName = "svc";
+    var t = document.startViewTransition(function(){
+      card.style.viewTransitionName = "";
+      dialog.style.viewTransitionName = "svc";
+      open();
+    });
+    if (t && t.finished) t.finished.finally(function(){ dialog.style.viewTransitionName = ""; }).catch(function(){});
+    return;
+  }
+  if (!reduced && hasGsap && window.Flip) {
+    var state = Flip.getState(card);
+    open();
+    Flip.from(state, {duration:.55, ease:"power3.inOut", absolute:true, nested:true});
+    return;
+  }
+  open();
+}
+document.getElementById("svc-close").addEventListener("click", function(){ dialog.close(); });
+dialog.addEventListener("close", function(){
+  dialog.style.viewTransitionName = "";
+  if (lastCard) lastCard.focus();
+});
+dialog.addEventListener("click", function(e){ if (e.target === dialog) dialog.close(); });
+document.getElementById("svc-cta").addEventListener("click", function(){
+  dialog.close();
   goToStep(3);
   document.getElementById("pricing").scrollIntoView({behavior: reduced ? "auto" : "smooth"});
 });
 
-/* ---------- پارالاکس واقعی سه‌لایه + ظهور هنگام اسکرول ---------- */
+/* نقاط لمسی ساختمان تعاملی -> همان پنجره جزئیات خدمت */
+document.querySelectorAll(".hotspot").forEach(function(hs){
+  hs.addEventListener("click", function(){
+    var i = parseInt(hs.getAttribute("data-service"), 10);
+    var card = listEl.children[i];
+    openService(i, card || hs);
+  });
+});
+
+/* ---------- داستان اسکرولی چهارصحنه‌ای (کد پایه کاربر، تطبیق‌یافته) ---------- */
+var story = document.getElementById("story");
+var simgs = Array.prototype.slice.call(story.querySelectorAll(".story-img"));
+var caps = Array.prototype.slice.call(story.querySelectorAll(".story-cap"));
+var dots = Array.prototype.slice.call(document.querySelectorAll(".story-dots button"));
+var storyBar = document.getElementById("story-bar");
+var clamp01 = function(v){ return Math.min(1, Math.max(0, v)); };
+var activeIdx = -1;
+
+function renderStory(){
+  var r = story.getBoundingClientRect();
+  var total = Math.max(1, r.height - window.innerHeight);
+  var p = clamp01(-r.top / total) * (simgs.length - 1);
+  simgs.forEach(function(el, i){
+    if (i) el.style.clipPath = "inset(" + ((1 - clamp01(p - i + 1)) * 100) + "% 0 0 0)";
+  });
+  storyBar.style.width = (clamp01(-r.top / total) * 100) + "%";
+  var idx = Math.min(simgs.length - 1, Math.max(0, Math.round(p)));
+  if (idx !== activeIdx) {
+    activeIdx = idx;
+    caps.forEach(function(c, i){ c.classList.toggle("is-active", i === idx); });
+    dots.forEach(function(d, i){ d.classList.toggle("is-active", i === idx); });
+  }
+}
+var ticking = false;
+function onScroll(){
+  if (ticking) return; ticking = true;
+  requestAnimationFrame(function(){ renderStory(); ticking = false; });
+}
+window.addEventListener("scroll", onScroll, {passive:true});
+window.addEventListener("resize", onScroll);
+dots.forEach(function(d){
+  d.addEventListener("click", function(){
+    var i = parseInt(d.getAttribute("data-goto"), 10);
+    var total = story.offsetHeight - window.innerHeight;
+    var y = story.offsetTop + (total * (i / (simgs.length - 1))) + 2;
+    window.scrollTo({top:y, behavior: reduced ? "auto" : "smooth"});
+  });
+});
+renderStory();
+
+/* ---------- اسلایدر قبل/بعد ---------- */
+var baWrap = document.getElementById("ba-wrap");
+var baBefore = document.getElementById("ba-before");
+var baRange = document.getElementById("ba-range");
+var baHandle = document.getElementById("ba-handle");
+function setBA(v){
+  v = Math.max(2, Math.min(98, v));
+  baBefore.style.clipPath = "inset(0 0 0 " + v + "%)";
+  baHandle.style.left = v + "%";
+  baRange.value = v;
+}
+baRange.addEventListener("input", function(){ setBA(parseFloat(this.value)); });
+var baDrag = false;
+function baFromEvent(e){
+  var r = baWrap.getBoundingClientRect();
+  var x = (e.touches ? e.touches[0].clientX : e.clientX);
+  setBA((x - r.left) / r.width * 100);
+}
+baWrap.addEventListener("pointerdown", function(e){ baDrag = true; baFromEvent(e); });
+window.addEventListener("pointermove", function(e){ if (baDrag) baFromEvent(e); });
+window.addEventListener("pointerup", function(){ baDrag = false; });
+setBA(50);
+
+/* ---------- ظهور هنگام اسکرول (GSAP، بدون پارالاکس) ---------- */
 if (hasGsap && !reduced && window.ScrollTrigger) {
   gsap.registerPlugin(ScrollTrigger);
   if (window.Flip) gsap.registerPlugin(Flip);
-  document.querySelectorAll(".px-layer").forEach(function(layer){
-    var depth = parseFloat(layer.getAttribute("data-px")) || 30;
-    gsap.fromTo(layer, {yPercent:-depth/12}, {yPercent:depth/12, ease:"none",
-      scrollTrigger:{trigger:"#hero-stage", start:"top top", end:"bottom top", scrub:true}});
+  gsap.utils.toArray(".reveal").forEach(function(el){
+    gsap.to(el, {opacity:1, y:0, duration:.85, ease:"power3.out",
+      scrollTrigger:{trigger:el, start:"top 90%", once:true}});
   });
+  gsap.from(".service-card", {opacity:0, y:34, duration:.6, stagger:.09, ease:"power3.out",
+    scrollTrigger:{trigger:"#service-list", start:"top 88%", once:true}});
+  gsap.from(".steps-list li", {opacity:0, y:24, duration:.5, stagger:.09, ease:"power3.out",
+    scrollTrigger:{trigger:".steps-list", start:"top 88%", once:true}});
   if (finePointer) {
-    var stage = document.getElementById("hero-stage");
-    stage.addEventListener("pointermove", function(e){
-      var r = stage.getBoundingClientRect();
-      var dx = (e.clientX - r.left)/r.width - .5;
-      var dy = (e.clientY - r.top)/r.height - .5;
-      document.querySelectorAll(".px-layer").forEach(function(layer){
-        var d = parseFloat(layer.getAttribute("data-px")) || 30;
-        gsap.to(layer, {x: dx * d * -0.35, duration:.9, ease:"power2.out", overwrite:"auto"});
-      });
+    document.addEventListener("pointermove", function(e){
+      var card = e.target.closest && e.target.closest(".service-card");
+      document.querySelectorAll(".service-card.tilting").forEach(function(c){ if (c !== card) { c.classList.remove("tilting"); gsap.set(c,{rotateX:0,rotateY:0}); }});
+      if (!card) return;
+      card.classList.add("tilting");
+      var r = card.getBoundingClientRect();
+      var rx = ((e.clientY - r.top)/r.height - .5) * -5;
+      var ry = ((e.clientX - r.left)/r.width - .5) * 5;
+      gsap.to(card, {rotateX:rx, rotateY:ry, transformPerspective:900, duration:.5, ease:"power2.out"});
     });
   }
-  gsap.utils.toArray(".reveal").forEach(function(el){
-    gsap.to(el, {opacity:1, y:0, duration:.9, ease:"power3.out",
-      scrollTrigger:{trigger:el, start:"top 88%", once:true}});
-  });
-  /* stagger کارت‌های خدمات و نمونه‌کارها */
-  gsap.from(".service-card", {opacity:0, x:28, duration:.6, stagger:.08, ease:"power3.out",
-    scrollTrigger:{trigger:"#service-cards", start:"top 85%", once:true}});
-  gsap.from(".steps-list li", {opacity:0, y:26, duration:.55, stagger:.1, ease:"power3.out",
-    scrollTrigger:{trigger:".steps-list", start:"top 85%", once:true}});
-  gsap.from(".portfolio-card", {opacity:0, y:34, duration:.65, stagger:.1, ease:"power3.out",
-    scrollTrigger:{trigger:"#portfolio-grid", start:"top 85%", once:true}});
 }
 
-/* ---------- تیلت سه‌بعدی روی کارت‌ها (فقط پوینتر دقیق) ---------- */
-if (finePointer && !reduced) {
-  document.addEventListener("pointermove", function(e){
-    var card = e.target.closest && e.target.closest(".service-card, .portfolio-card");
-    document.querySelectorAll(".tilting").forEach(function(c){ if (c !== card) { c.classList.remove("tilting"); if(hasGsap) gsap.set(c,{rotateX:0,rotateY:0}); }});
-    if (!card) return;
-    card.classList.add("tilting");
-    var r = card.getBoundingClientRect();
-    var rx = ((e.clientY - r.top)/r.height - .5) * -7;
-    var ry = ((e.clientX - r.left)/r.width - .5) * 7;
-    if (hasGsap) gsap.to(card, {rotateX:rx, rotateY:ry, transformPerspective:800, duration:.5, ease:"power2.out"});
-  });
-}
-
-/* ---------- فرم مرحله‌ای قیمت‌دهی ---------- */
+/* ---------- فرم مرحله‌ای قیمت‌دهی با خلاصه درخواست ---------- */
 var form = document.getElementById("quote-form");
 var panes = Array.prototype.slice.call(document.querySelectorAll(".step-pane"));
-var total = panes.length;
+var totalSteps = panes.length;
 var step = 1;
 var bar = document.getElementById("step-bar");
 var countEl = document.getElementById("step-count");
@@ -204,17 +299,15 @@ function refreshSummary(){
   document.getElementById("quote-summary").innerHTML = lines.length ? lines.join("<br>") : "هنوز اطلاعاتی ثبت نشده است.";
 }
 function goToStep(n){
-  step = Math.max(1, Math.min(total, n));
+  step = Math.max(1, Math.min(totalSteps, n));
   panes.forEach(function(p){ p.hidden = parseInt(p.getAttribute("data-step"),10) !== step; });
-  bar.style.width = (step/total*100) + "%";
-  countEl.textContent = "مرحله " + step + " از " + total + ": " + panes[step-1].getAttribute("data-label");
+  bar.style.width = (step/totalSteps*100) + "%";
+  countEl.textContent = "مرحله " + step + " از " + totalSteps + ": " + panes[step-1].getAttribute("data-label");
   prevBtn.hidden = step === 1;
-  nextBtn.hidden = step === total;
-  submitBtn.hidden = step !== total;
+  nextBtn.hidden = step === totalSteps;
+  submitBtn.hidden = step !== totalSteps;
   errorEl.hidden = true;
-  if (step === total) refreshSummary();
-  var first = panes[step-1].querySelector("input,textarea,button:not(.chip)");
-  if (first && step > 1) { try{ first.focus({preventScroll:true}); }catch(e){} }
+  if (step === totalSteps) refreshSummary();
 }
 nextBtn.addEventListener("click", function(){
   var err = validateStep(step);
@@ -260,38 +353,7 @@ document.getElementById("download-summary").addEventListener("click", function()
 });
 goToStep(1);
 
-/* ---------- نمونه‌کارها: فقط نمونه چیدمان با برچسب شفاف ---------- */
-var PORTFOLIO = [
-  {img:"assets/images/project-demolition.webp", title:"تخریب و آماده‌سازی سازه", desc:"نمونه چیدمان برای خدمت تخریب کنترل‌شده"},
-  {img:"assets/images/project-cutting.webp", title:"برش دقیق بتن", desc:"نمونه چیدمان برای سیم‌برش و وال‌ساو"},
-  {img:"assets/images/rebar.webp", title:"آرماتوربندی سازه", desc:"نمونه چیدمان برای آرماتوربندی و خاموت‌زنی"},
-  {img:"assets/images/service-earthworks.webp", title:"خاک‌برداری و آماده‌سازی محل", desc:"نمونه چیدمان برای عملیات خاکی"},
-  {img:"assets/images/hero-construction.webp", title:"اجرای اسکلت", desc:"نمونه چیدمان برای اجرای سازه"},
-  {img:"assets/images/capabilities-cutting.webp", title:"برش بتن در کارگاه", desc:"نمونه چیدمان برای عملیات تخصصی برش"}
-];
-var grid = document.getElementById("portfolio-grid");
-var lightbox = document.getElementById("lightbox");
-var lbImg = document.getElementById("lightbox-img");
-var lbCap = document.getElementById("lightbox-caption");
-PORTFOLIO.forEach(function(p){
-  var card = document.createElement("button");
-  card.type = "button"; card.className = "portfolio-card";
-  card.setAttribute("aria-label", "نمایش بزرگ: تصویر نمونه " + p.title);
-  card.innerHTML = '<img src="'+p.img+'" alt="تصویر نمونه: '+p.title+'" loading="lazy"><span class="pc-body"><span class="sample-tag">نمونه چیدمان</span><h3>'+p.title+'</h3><p>'+p.desc+'</p></span>';
-  card.addEventListener("click", function(){
-    lbImg.src = p.img; lbImg.alt = "تصویر نمونه: " + p.title;
-    lbCap.textContent = p.title + " — نمونه چیدمان، نه پروژه واقعی";
-    lightbox.classList.add("open"); lightbox.setAttribute("aria-hidden","false");
-    document.getElementById("lightbox-close").focus();
-  });
-  grid.appendChild(card);
-});
-function closeLb(){ lightbox.classList.remove("open"); lightbox.setAttribute("aria-hidden","true"); }
-document.getElementById("lightbox-close").addEventListener("click", closeLb);
-lightbox.addEventListener("click", function(e){ if (e.target === lightbox) closeLb(); });
-document.addEventListener("keydown", function(e){ if (e.key === "Escape") closeLb(); });
-
-/* ---------- فرم تماس پایانی ---------- */
+/* ---------- فرم تماس ---------- */
 document.getElementById("contact-form-el").addEventListener("submit", function(e){
   e.preventDefault();
   var f = e.target;
