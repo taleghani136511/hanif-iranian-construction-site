@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#120f16">
+<meta name="theme-color" content="#F3F3F1">
 <meta name="description" content="حنیف ایرانیان؛ تخریب کنترل‌شده، گودبرداری، تحکیم خاک، مقاوم‌سازی اسکلت، اجرای اسکلت و برش بتن. از ساختمان قدیمی تا اسکلت جدید، در یک داستان اسکرولی.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="حنیف ایرانیان | از ساختمان قدیمی تا سازه جدید">
@@ -16,6 +16,7 @@
 <link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/images/story-1-old-building-mobile.webp" as="image" media="(max-width:700px)">
 <link rel="stylesheet" href="redesign.css?v=2">
+<link rel="stylesheet" href="despe-redesign.css?v=1">
 <noscript><style>.reveal,.story-img{opacity:1!important}</style></noscript>
 </head>
 <body>
@@ -30,7 +31,6 @@
     <a href="#beforeafter">قبل و بعد</a>
     <a href="#process">مراحل کار</a>
     <a href="#about">درباره ما</a>
-    <a href="#partners">همکاران ما</a>
     <a href="#gallery">آلبوم عکس‌ها</a>
     <a href="#pricing">قیمت‌دهی</a>
     <a href="#contact-form">تماس</a>
@@ -76,8 +76,8 @@
   <!-- خدمات: لمس هر خدمت، پنجره جزئیات با morph -->
   <section class="section" id="services" aria-labelledby="services-title">
     <div class="section-head reveal">
-      <h2 id="services-title">خدمات را لمس کنید</h2>
-      <p>روی هر خدمت بزنید؛ عکس، توضیح، مراحل انجام و دکمه درخواست آن نمایش داده می‌شود.</p>
+      <h2 id="services-title">خدمات</h2>
+      <p>هر خدمت با عنوان و توضیح کوتاه روی کارت معرفی شده است؛ برای دیدن مراحل اجرا، کارت را باز کنید.</p>
     </div>
     <div class="service-asym" id="service-list"></div>
   </section>
@@ -89,7 +89,7 @@
       <p>روی نقاط روی ساختمان بزنید؛ خدمت مرتبط با همان بخش ساختمان نمایش داده می‌شود.</p>
     </div>
     <div class="building-wrap reveal">
-      <img src="assets/images/story-1-old-building.webp" srcset="assets/images/story-1-old-building-mobile.webp 800w, assets/images/story-1-old-building.webp 1600w" sizes="(max-width:700px) 100vw, 1100px" alt="نمای ساختمان قدیمی با نقاط لمسی خدمات" loading="lazy">
+      <img src="assets/images/project-demolition.webp" sizes="(max-width:700px) 100vw, 1100px" alt="نمای عملیات تخریب برای نمایش نقاط مرتبط با خدمات" loading="lazy">
       <button type="button" class="hotspot" style="--x:32%;--y:22%" data-service="5" aria-label="برش بتن و عملیات تخصصی"><span>برش بتن</span></button>
       <button type="button" class="hotspot" style="--x:62%;--y:30%" data-service="3" aria-label="مقاوم‌سازی اسکلت"><span>مقاوم‌سازی اسکلت</span></button>
       <button type="button" class="hotspot" style="--x:50%;--y:58%" data-service="2" aria-label="تحکیم خاک"><span>تحکیم خاک</span></button>
@@ -125,7 +125,7 @@
     </div>
     <div class="process-asym">
       <div class="process-video reveal">
-        <video id="process-video" src="assets/process-steps.mp4" poster="assets/images/story-1-old-building.webp" controls playsinline preload="metadata" aria-label="ویدئوی فارسی مراحل همکاری: درخواست، بازدید، بررسی فنی، پیشنهاد قیمت، تجهیز و اجرا"></video>
+      <video id="process-video" src="assets/process-steps.mp4" poster="assets/images/capabilities-cutting.webp" controls playsinline preload="metadata" aria-label="ویدئوی فارسی مراحل همکاری: درخواست، بازدید، بررسی فنی، پیشنهاد قیمت، تجهیز و اجرا"></video>
         <p class="video-caption">ویدئوی ۲۵ ثانیه‌ای مراحل همکاری با صدا</p>
       </div>
       <ol class="steps-list reveal">
@@ -148,7 +148,7 @@
 
     <div class="hanif-panel reveal">
       <div class="hanif-hero">
-        <img src="assets/images/story-4-steel-frame.webp" srcset="assets/images/story-4-steel-frame-mobile.webp 800w, assets/images/story-4-steel-frame.webp 1600w" sizes="(max-width:700px) 100vw, 1100px" alt="اسکلت فلزی جدید در حال اجرا با تاورکرین؛ نمونه مسیر کاری حنیف ایرانیان" loading="lazy">
+        <img src="assets/images/about-engineering.webp" sizes="(max-width:700px) 100vw, 1100px" alt="بررسی نقشه‌های اجرایی برای برنامه‌ریزی مراحل ساخت" loading="lazy">
         <div class="hanif-hero-caption">
           <span class="brand-mark" aria-hidden="true">ح</span>
           <div>
@@ -214,21 +214,6 @@
     </div>
   </section>
 
-  <!-- شرکت‌هایی که با آن‌ها کار کرده‌ایم: لوگوها پس از ارسال اضافه می‌شوند -->
-  <section class="section section-alt" id="partners" aria-labelledby="partners-title">
-    <div class="section-head reveal">
-      <h2 id="partners-title">شرکت‌هایی که با آن‌ها کار کرده‌ایم</h2>
-      <p>لوگوی شرکت‌ها و مجموعه‌هایی که در پروژه‌ها با حنیف ایرانیان همکاری داشته‌اند، پس از تأیید و ارسال فایل، در این بخش قرار می‌گیرد.</p>
-    </div>
-    <div class="partner-logos reveal" aria-label="جای لوگوهای شرکت‌های همکار">
-      <div class="partner-slot"><span>لوگوی همکار ۱</span><small>پس از ارسال فایل لوگو اضافه می‌شود</small></div>
-      <div class="partner-slot"><span>لوگوی همکار ۲</span><small>پس از ارسال فایل لوگو اضافه می‌شود</small></div>
-      <div class="partner-slot"><span>لوگوی همکار ۳</span><small>پس از ارسال فایل لوگو اضافه می‌شود</small></div>
-      <div class="partner-slot"><span>لوگوی همکار ۴</span><small>پس از ارسال فایل لوگو اضافه می‌شود</small></div>
-    </div>
-    <p class="partners-note reveal">هیچ نام یا لوگویی بدون ارسال و تأیید شما در سایت قرار نمی‌گیرد؛ به محض فرستادن لوگوها، همین جای خالی‌ها با فایل‌های واقعی جایگزین می‌شوند.</p>
-  </section>
-
   <!-- آلبوم عکس‌ها: عکس شاخص، دسته‌بندی و نمایش بزرگ -->
   <section class="section" id="gallery" aria-labelledby="gallery-title">
     <div class="section-head reveal">
@@ -248,31 +233,31 @@
     <div class="photo-album reveal" aria-label="آلبوم عکس‌های پروژه">
       <figure class="album-feature" data-category="demolition">
         <button type="button" class="album-open" data-title="تخریب کنترل‌شده" data-desc="تخریب مرحله‌به‌مرحله ساختمان با بیل مکانیکی بلند؛ نمونه چیدمان آلبوم." aria-label="مشاهده بزرگ عکس تخریب کنترل‌شده">
-          <img src="assets/images/story-2-demolition.webp" srcset="assets/images/story-2-demolition-mobile.webp 800w, assets/images/story-2-demolition.webp 1600w" sizes="(max-width:700px) 100vw, 1100px" alt="نمونه تخریب کنترل‌شده ساختمان با بیل مکانیکی بلند، غبار و میلگرد نمایان" loading="lazy">
+          <img src="assets/images/project-demolition.webp" sizes="(max-width:700px) 100vw, 1100px" alt="نمونه چیدمان عملیات تخریب در کارگاه" loading="lazy">
           <figcaption><span class="album-cap-text"><strong>تخریب کنترل‌شده</strong><small>بیل مکانیکی بلند، مرحله‌به‌مرحله و ایمن</small></span><span class="album-badge">نمونه</span></figcaption>
         </button>
       </figure>
       <figure data-category="structure">
         <button type="button" class="album-open" data-title="ساختمان قدیمی" data-desc="وضع موجود پیش از شروع عملیات؛ نمونه چیدمان آلبوم." aria-label="مشاهده بزرگ عکس ساختمان قدیمی">
-          <img src="assets/images/story-1-old-building.webp" srcset="assets/images/story-1-old-building-mobile.webp 800w, assets/images/story-1-old-building.webp 1600w" sizes="(max-width:700px) 100vw, 560px" alt="ساختمان قدیمی چهارطبقه در خیابان تهران پیش از شروع عملیات" loading="lazy">
-          <figcaption><span class="album-cap-text"><strong>ساختمان قدیمی</strong><small>شروع هر پروژه با شناخت وضع موجود</small></span><span class="album-badge">نمونه</span></figcaption>
+          <img src="assets/images/hero-construction.webp" sizes="(max-width:700px) 100vw, 560px" alt="نمای کلی یک کارگاه ساختمانی" loading="lazy">
+          <figcaption><span class="album-cap-text"><strong>کارگاه ساختمانی</strong><small>نمای کلی فضای اجرا</small></span><span class="album-badge">نمونه</span></figcaption>
         </button>
       </figure>
       <figure data-category="excavation">
         <button type="button" class="album-open" data-title="گودبرداری و تحکیم خاک" data-desc="گود عمیق با دیوارهای نیلینگ و شاتکریت؛ نمونه چیدمان آلبوم." aria-label="مشاهده بزرگ عکس گودبرداری و تحکیم خاک">
-          <img src="assets/images/story-3-excavation.webp" srcset="assets/images/story-3-excavation-mobile.webp 800w, assets/images/story-3-excavation.webp 1600w" sizes="(max-width:700px) 100vw, 560px" alt="نمونه گودبرداری عمیق با دیوارهای نیلینگ و شاتکریت و بیل مکانیکی داخل گود" loading="lazy">
+          <img src="assets/images/service-earthworks.webp" sizes="(max-width:700px) 100vw, 560px" alt="نمونه عملیات خاک‌برداری" loading="lazy">
           <figcaption><span class="album-cap-text"><strong>گودبرداری و تحکیم خاک</strong><small>دیواره پایدار با نیلینگ و شاتکریت</small></span><span class="album-badge">نمونه</span></figcaption>
         </button>
       </figure>
       <figure data-category="structure">
         <button type="button" class="album-open" data-title="اجرای اسکلت" data-desc="اسکلت فلزی جدید در حال بالا آمدن از گود با تاورکرین؛ نمونه چیدمان آلبوم." aria-label="مشاهده بزرگ عکس اجرای اسکلت">
-          <img src="assets/images/story-4-steel-frame.webp" srcset="assets/images/story-4-steel-frame-mobile.webp 800w, assets/images/story-4-steel-frame.webp 1600w" sizes="(max-width:700px) 100vw, 560px" alt="نمونه اجرای اسکلت فلزی جدید با تاورکرین و کارگران دارای تجهیزات ایمنی" loading="lazy">
-          <figcaption><span class="album-cap-text"><strong>اجرای اسکلت</strong><small>اسکلت فلزی تازه از دل گود</small></span><span class="album-badge">نمونه</span></figcaption>
+          <img src="assets/images/rebar.webp" sizes="(max-width:700px) 100vw, 560px" alt="نمونه آرماتوربندی سازه در کارگاه" loading="lazy">
+          <figcaption><span class="album-cap-text"><strong>آرماتوربندی سازه</strong><small>آماده‌سازی سازه برای ادامهٔ اجرا</small></span><span class="album-badge">نمونه</span></figcaption>
         </button>
       </figure>
       <figure data-category="demolition">
         <button type="button" class="album-open" data-title="عملیات تخریب" data-desc="نمونه عملیات تخریب در کارگاه؛ عکس واقعی پروژه پس از ارسال جایگزین می‌شود." aria-label="مشاهده بزرگ عکس عملیات تخریب">
-          <img src="assets/images/project-demolition.webp" sizes="(max-width:700px) 100vw, 560px" alt="نمونه عملیات تخریب در کارگاه" loading="lazy">
+          <img src="assets/images/service-demolition.webp" sizes="(max-width:700px) 100vw, 560px" alt="نمونه تخریب کنترل‌شده با ماشین‌آلات" loading="lazy">
           <figcaption><span class="album-cap-text"><strong>عملیات تخریب</strong><small>جمع‌آوری و خروج نخاله پس از تخریب</small></span><span class="album-badge">نمونه</span></figcaption>
         </button>
       </figure>
@@ -284,7 +269,7 @@
       </figure>
       <figure data-category="cutting">
         <button type="button" class="album-open" data-title="برش و عملیات تخصصی" data-desc="دستگاه سیم‌برش الماسه برای برش‌های دقیق بتن؛ نمونه چیدمان آلبوم." aria-label="مشاهده بزرگ عکس سیم‌برش بتن">
-          <img src="assets/images/service-wire-saw.webp" sizes="(max-width:700px) 100vw, 560px" alt="نمونه دستگاه سیم‌برش الماسه برای برش بتن" loading="lazy">
+          <img src="assets/images/service-wall-saw.webp" sizes="(max-width:700px) 100vw, 560px" alt="نمونه برش بتن با دستگاه وال‌ساو" loading="lazy">
           <figcaption><span class="album-cap-text"><strong>سیم‌برش بتن</strong><small>برش دقیق برای بازشو و جداسازی قطعات</small></span><span class="album-badge">نمونه</span></figcaption>
         </button>
       </figure>
@@ -374,7 +359,7 @@
           <button type="button" class="btn btn-ghost-dark" id="copy-summary">کپی متن درخواست</button>
           <button type="button" class="btn btn-ghost-dark" id="download-summary">دانلود فایل درخواست</button>
         </div>
-        <p class="demo-note">نسخه نمایشی: شماره تماس شرکت هنوز تأیید و در سایت درج نشده است؛ پس از تأیید مالک، ارسال مستقیم به فرم وصل می‌شود.</p>
+      <p class="demo-note">این فرم درخواست را برای کپی یا دانلود آماده می‌کند؛ ارسال مستقیم در این نسخه فعال نیست.</p>
       </div>
     </form>
   </section>
@@ -385,7 +370,7 @@
       <div class="reveal">
         <h2 id="contact-title">تماس</h2>
         <p>برای پرسش‌های عمومی از این فرم استفاده کنید. برای قیمت پروژه، فرم مرحله‌ای بالا کامل‌تر است.</p>
-        <p class="demo-note">اطلاعات تماس شرکت پس از تأیید مالک در سایت درج می‌شود.</p>
+        <p class="demo-note">پیام در همین صفحه آماده می‌شود و برای ارسال باید آن را کپی کنید.</p>
       </div>
       <form class="simple-form reveal" id="contact-form-el" aria-label="فرم تماس">
         <label class="field"><span>نام</span><input type="text" name="cname" required autocomplete="name" placeholder="نام شما"></label>
@@ -412,7 +397,7 @@
   <div class="footer-inner">
     <strong>حنیف ایرانیان</strong>
     <p>تخریب کنترل‌شده، گودبرداری، تحکیم خاک، مقاوم‌سازی اسکلت، اجرای اسکلت فلزی و بتنی، برش بتن.</p>
-    <p class="footer-note">تصاویر داستان و ساختمان تعاملی، نمونه چیدمان‌اند. اطلاعات تماس و عکس پروژه‌های واقعی پس از تأیید مالک منتشر می‌شوند.</p>
+    <p class="footer-note">تصاویر این صفحه نمونهٔ چیدمان‌اند و نمونه‌کار واقعی شرکت محسوب نمی‌شوند.</p>
     <a href="#top" class="to-top">بازگشت به بالای صفحه</a>
   </div>
 </footer>

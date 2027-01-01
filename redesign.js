@@ -20,15 +20,15 @@ mainNav.addEventListener("click", function(e){
 var SERVICES = [
   {title:"تخریب کنترل‌شده", short:"تخریب مرحله‌به‌مرحله با ماشین‌آلات بلند و کنترل غبار و ایمنی.",
    desc:"تخریب سازه‌های موجود با روش و ماشین‌آلات متناسب با نوع سازه، فضای کارگاه و شرایط اطراف؛ از بالا به پایین و با کنترل مسیر ریزش.",
-   img:"assets/images/story-2-demolition.webp", alt:"تخریب نیمه‌کاره ساختمان با بیل مکانیکی بلند",
+   img:"assets/images/service-demolition.webp", alt:"تخریب کنترل‌شده با ماشین‌آلات در کارگاه",
    steps:["بررسی سازه و شرایط اطراف در بازدید","انتخاب روش و ماشین‌آلات تخریب","ایمن‌سازی محدوده و کنترل غبار","تخریب مرحله‌به‌مرحله از بالا به پایین","جمع‌آوری و خروج ضایعات و آماده‌سازی زمین"]},
   {title:"گودبرداری", short:"حفاری و خروج خاک با توجه به عمق، زمین و دسترسی کارگاه.",
    desc:"برنامه‌ریزی و اجرای گودبرداری با توجه به شرایط زمین، دسترسی ماشین‌آلات، عمق عملیات و الزامات ایمنی پروژه.",
-   img:"assets/images/story-3-excavation.webp", alt:"گودبرداری عمیق با بیل مکانیکی داخل گود",
+   img:"assets/images/service-earthworks.webp", alt:"عملیات خاک‌برداری با ماشین‌آلات کارگاهی",
    steps:["بررسی زمین و ابعاد دقیق گود","انتخاب ماشین‌آلات بر اساس دسترسی محل","حفاری و خروج خاک به‌صورت مرحله‌ای","کنترل پایداری لبه‌ها در حین کار","تسطیح کف گود و تحویل برای مرحله بعد"]},
   {title:"تحکیم خاک", short:"پایدارسازی دیواره گود با نیلینگ و شاتکریت متناسب با زمین.",
    desc:"تقویت و پایدارسازی خاک محل پروژه و دیواره‌های گود، متناسب با شرایط زمین و روش اجرایی انتخاب‌شده در بررسی فنی.",
-   img:"assets/images/service-wall-saw.webp", alt:"اجرای عملیات تخصصی پایدارسازی در کارگاه",
+   img:"assets/images/about-engineering.webp", alt:"بررسی نقشه‌های اجرایی برای انتخاب روش پایدارسازی خاک",
    steps:["بررسی نوع خاک و شرایط زمین","طرح پایدارسازی متناسب با گود و سازه‌های اطراف","اجرای نیلینگ و شاتکریت دیواره‌ها","کنترل و پایش حین اجرا","تحویل دیواره پایدار برای ادامه عملیات"]},
   {title:"مقاوم‌سازی اسکلت", short:"افزایش پایداری اسکلت‌های فلزی و بتنی موجود.",
    desc:"افزایش ظرفیت و پایداری اسکلت‌های فلزی و بتنی موجود با روش متناسب با وضعیت سازه و هدف پروژه.",
@@ -36,11 +36,11 @@ var SERVICES = [
    steps:["ارزیابی وضعیت فعلی اسکلت","انتخاب روش مقاوم‌سازی بر اساس سازه","آماده‌سازی و اجرای تقویت","کنترل کیفیت در هر مرحله","تحویل بخش مقاوم‌سازی‌شده"]},
   {title:"اجرای اسکلت فلزی و بتنی", short:"اجرای اسکلت طبق نقشه، با کنترل کیفیت مرحله‌ای.",
    desc:"اجرای اسکلت ساختمان‌های فلزی و بتنی طبق نقشه‌های اجرایی، با کنترل کیفیت در هر مرحله از فونداسیون تا سقف.",
-   img:"assets/images/story-4-steel-frame.webp", alt:"اسکلت فلزی جدید در حال بالا آمدن با تاورکرین",
+   img:"assets/images/hero-construction.webp", alt:"کارگاه ساختمانی در حال اجرای عملیات سازه",
    steps:["بررسی نقشه‌های اجرایی و شرایط گود","اجرای فونداسیون و آماده‌سازی","نصب و اجرای اسکلت فلزی یا بتنی","کنترل کیفیت و ابعاد در هر طبقه","تحویل اسکلت برای مراحل بعدی ساخت"]},
   {title:"برش بتن و عملیات تخصصی", short:"برش بتن با سیم‌برش و وال‌ساو، تمیز و کنترل‌شده.",
    desc:"برش بتن با سیم‌برش و وال‌ساو و عملیات تخصصی کنترل‌شده در سازه‌های موجود، بدون آسیب اضافی به بخش‌های باقی‌مانده.",
-   img:"assets/images/project-cutting.webp", alt:"برش بتن در کارگاه با دستگاه برش",
+   img:"assets/images/service-wire-saw.webp", alt:"دستگاه سیم‌برش الماسه برای برش بتن",
    steps:["مشخص‌کردن خط برش و شرایط سازه","انتخاب دستگاه مناسب، سیم‌برش یا وال‌ساو","برش کنترل‌شده با مهار گردوغبار","جداسازی و خروج قطعات بریده‌شده","پاک‌سازی محل برش"]}
 ];
 
@@ -59,7 +59,7 @@ SERVICES.forEach(function(s, i){
   card.type = "button";
   card.className = "service-card";
   card.setAttribute("aria-haspopup", "dialog");
-  card.innerHTML = '<span class="sc-img"><img src="'+s.img+'" alt="'+s.alt+'" loading="lazy"></span><span class="sc-body"><h3>'+s.title+'</h3><p>'+s.short+'</p><span class="sc-open">مشاهده جزئیات و درخواست ←</span></span>';
+  card.innerHTML = '<span class="sc-img"><img src="'+s.img+'" alt="'+s.alt+'" loading="lazy"></span><span class="sc-body"><span class="sc-title" role="heading" aria-level="3">'+s.title+'</span><p>'+s.short+'</p><span class="sc-open">مشاهده جزئیات و درخواست ←</span></span>';
   card.addEventListener("click", function(){ openService(i, card); });
   listEl.appendChild(card);
 });
@@ -359,7 +359,7 @@ document.getElementById("contact-form-el").addEventListener("submit", function(e
   var f = e.target;
   var text = "پیام از سایت حنیف ایرانیان\nنام: " + f.cname.value.trim() + "\nراه ارتباطی: " + f.cway.value.trim() +
     (f.csubject.value.trim() ? "\nموضوع: " + f.csubject.value.trim() : "") + "\nپیام: " + f.cmessage.value.trim();
-  document.getElementById("contact-status").textContent = "پیام شما آماده شد؛ برای ارسال، آن را کپی کنید. (نسخه نمایشی تا تأیید شماره شرکت)";
+  document.getElementById("contact-status").textContent = "پیام شما آماده شد؛ آن را کپی کنید و از مسیر ارتباطی موردنظرتان بفرستید.";
   if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).catch(function(){});
 });
 
