@@ -6,7 +6,12 @@
 .hx .bld{transform-origin:50% 100%}
 .hx .exc{transform-origin:24% 70%}
 .hx h1{position:absolute;top:17svh;left:0;right:0;margin:0;padding:0 12px;text-align:center;font:900 clamp(40px,8vw,130px)/1.35 Vazirmatn,sans-serif;color:#fff;text-shadow:0 4px 30px rgba(0,0,0,.45);will-change:transform}
-.hx-sub{position:absolute;bottom:18px;right:16px;margin:0;padding:6px 14px;border-radius:99px;background:rgba(0,0,0,.55);color:#fff;font-size:14px}
+.hx-act{position:absolute;bottom:18px;left:12px;right:12px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.hx-sub{margin:0;padding:6px 14px;border-radius:99px;background:rgba(0,0,0,.6);color:#fff;font-size:14px;text-align:center}
+.hx-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.hx-btns .btn{min-height:48px;display:inline-flex;align-items:center}
+.hx-call{background:#fff;color:#161616}
+#featured-projects[hidden]{display:none}
 @media (max-aspect-ratio:3/4){
 .hx{height:170vh}
 .hx-scene{inset:0;width:100%;height:100%;aspect-ratio:auto;translate:none}
@@ -15,3 +20,5 @@
 .hx h1{top:13svh}
 }
 @media (prefers-reduced-motion:reduce){.hx{height:100svh}}
+
+@media (max-width:420px){.hx-btns{flex-wrap:nowrap;gap:8px}.hx-btns .btn{padding-inline:14px;font-size:14px;white-space:nowrap}}

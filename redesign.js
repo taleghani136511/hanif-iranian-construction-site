@@ -59,7 +59,7 @@ SERVICES.forEach(function(s, i){
   card.type = "button";
   card.className = "service-card";
   card.setAttribute("aria-haspopup", "dialog");
-  card.innerHTML = '<span class="sc-img"><img src="'+s.img+'" alt="'+s.alt+'" loading="lazy"></span><span class="sc-body"><span class="sc-title" role="heading" aria-level="3">'+s.title+'</span><p>'+s.short+'</p><span class="sc-open">مشاهده جزئیات و درخواست ←</span></span>';
+  card.innerHTML = '<span class="sc-img"><img src="'+s.img+'" alt="'+s.alt+'" loading="lazy"></span><span class="sc-body"><span class="sc-title" role="heading" aria-level="3">'+s.title+'</span><p>'+s.short+'</p><span class="sc-open">جزئیات خدمت و ثبت درخواست ←</span></span>';
   card.addEventListener("click", function(){ openService(i, card); });
   listEl.appendChild(card);
 });
