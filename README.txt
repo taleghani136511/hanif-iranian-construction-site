@@ -6,7 +6,10 @@
 - index.html: ساختار کامل صفحه فارسی و راست‌چین، شامل صفحهٔ خوش‌آمدگویی دو‌زبانه و Welcome Hero جدید
 - styles.css و partners.css: طراحی واکنش‌گرا و استایل بخش‌ها
 - motion.css: لایه reveal و پشتیبانی از prefers-reduced-motion
-- script.js: تب خدمات با transition، فیلتر متحرک پروژه‌ها، لایت‌باکس سینمایی، منوی موبایل، رفتار فرم و Anime.js motion layer
+- redesign.js: تب خدمات، فیلتر آلبوم، منوی موبایل، فرم‌ها و لایهٔ حرکت محلی
+- assets/js/album-photoswipe.js: PhotoSwipe محلی برای بزرگ‌نمایی و ورق‌زدن عکس‌های آلبوم
+- assets/js/featured-projects.js و gallery-projects.css: اسلایدر پروژه‌های شاخص با جای‌خالی‌های مشخص تا دریافت محتوای واقعی و تأییدشده
+- assets/js/vendor/photoswipe/: فایل‌های محلی PhotoSwipe 5.4.4 و مجوز MIT؛ بدون CDN
 - assets/js/anime.min.js: نسخه محلی Anime.js v5.0.1
 - assets/images/: تصاویر محلی نمونه برای نمایش چیدمان
 - assets/fonts/: فونت Vazirmatn به‌صورت محلی همراه با مجوز OFL

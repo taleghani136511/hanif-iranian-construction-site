@@ -39,6 +39,13 @@
 - متن مجوز در بسته: `assets/fonts/OFL.txt`
 - فایل‌های محلی: `vazirmatn-arabic.woff2`، `vazirmatn-latin-ext.woff2`، `vazirmatn-latin.woff2`
 
+## کتابخانهٔ رابط کاربری
+
+- **PhotoSwipe 5.4.4** — نمایش بزرگ، بزرگ‌نمایی و ورق‌زدن عکس‌های آلبوم.
+- منبع: https://photoswipe.com/ و بستهٔ npm `photoswipe@5.4.4`
+- مجوز: MIT؛ متن مجوز در `assets/js/vendor/photoswipe/LICENSE` نگهداری می‌شود.
+- فایل‌های JavaScript و CSS در `assets/js/vendor/photoswipe/` قرار دارند و از CDN بارگیری نمی‌شوند.
+
 ## نکته جایگزینی
 
 اگر تصویر واقعی پروژه‌ای جایگزین شد، نام فایل و متن alt را به‌روزرسانی کنید و منبع/مجوز آن را در همین جدول ثبت کنید. برای حذف تصاویر نمونه، فقط مسیرهای مربوطه را در `index.html` و `script.js` تغییر دهید.
