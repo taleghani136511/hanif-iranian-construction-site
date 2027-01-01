@@ -339,6 +339,9 @@ form.addEventListener("submit", function(e){
   box.hidden = false;
   box.scrollIntoView({behavior: reduced ? "auto" : "smooth", block:"center"});
 });
+document.getElementById("wa-send").addEventListener("click", function(){
+  window.open("https://wa.me/989120929324?text=" + encodeURIComponent(buildSummaryText()), "_blank", "noopener");
+});
 document.getElementById("copy-summary").addEventListener("click", function(){
   var text = buildSummaryText();
   if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -359,8 +362,8 @@ document.getElementById("contact-form-el").addEventListener("submit", function(e
   var f = e.target;
   var text = "پیام از سایت حنیف عمران ایرانیان\nنام: " + f.cname.value.trim() + "\nراه ارتباطی: " + f.cway.value.trim() +
     (f.csubject.value.trim() ? "\nموضوع: " + f.csubject.value.trim() : "") + "\nپیام: " + f.cmessage.value.trim();
-  document.getElementById("contact-status").textContent = "پیام شما آماده شد؛ آن را کپی کنید و از مسیر ارتباطی موردنظرتان بفرستید.";
-  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).catch(function(){});
+  document.getElementById("contact-status").textContent = "واتساپ باز می‌شود؛ ارسال نهایی را آنجا بزنید.";
+  window.open("https://wa.me/989120929324?text=" + encodeURIComponent(text), "_blank", "noopener");
 });
 
 /* ---------- آلبوم عکس‌ها: فیلتر دسته‌ها و نمایش بزرگ ---------- */
